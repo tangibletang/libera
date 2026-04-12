@@ -1,5 +1,10 @@
 import { PackageId } from './session-data';
 
+// Lowercase the first character — for answers that slot mid-sentence
+const lc = (s: string) => s ? s.charAt(0).toLowerCase() + s.slice(1) : s;
+// Uppercase the first character — for answers that open a sentence fragment
+const uc = (s: string) => s ? s.charAt(0).toUpperCase() + s.slice(1) : s;
+
 export type EftInputType = 'single-plus-carousel' | 'two-singles';
 
 export interface EftConfig {
@@ -19,7 +24,7 @@ export const EFT_CONFIGS: Record<PackageId, EftConfig> = {
     inputType: 'single-plus-carousel',
     labelB: 'Three sounds that you hear',
     buildNarrative: ([a = '', b = '', c = '', d = '']) =>
-      `I wake up. I'm in ${a || '…'}.\n\nThe first thing I hear is ${b || '…'}. Then ${c || '…'}. Somewhere, ${d || '…'}.\n\nSomething feels quietly right. I'm not rushing toward anything. I'm just here, in this morning, and it fits.\n\nThis is my life. And it feels like mine.`,
+      `I wake up. I'm in ${a || '…'}.\n\nThe first thing I hear is ${lc(b) || '…'}. Then ${lc(c) || '…'}. Somewhere, ${lc(d) || '…'}.\n\nSomething feels quietly right. I'm not rushing toward anything. I'm just here, in this morning, and it fits.\n\nThis is my life. And it feels like mine.`,
   },
 
   'earned-moment': {
@@ -29,7 +34,7 @@ export const EFT_CONFIGS: Record<PackageId, EftConfig> = {
     inputType: 'two-singles',
     labelB: 'What does the feeling feel like?',
     buildNarrative: ([a = '', b = '']) =>
-      `I've just ${a || '…'}.\n\nI'm sitting quietly. I don't need to tell anyone right now. I just know what this took.\n\nIn my chest there is ${b || '…'}.\n\nI did this. And I will carry that forward.`,
+      `I've just ${lc(a) || '…'}.\n\nI'm sitting quietly. I don't need to tell anyone right now. I just know what this took.\n\nIn my chest there is ${lc(b) || '…'}.\n\nI did this. And I will carry that forward.`,
   },
 
   'lighter-you': {
@@ -39,7 +44,7 @@ export const EFT_CONFIGS: Record<PackageId, EftConfig> = {
     inputType: 'single-plus-carousel',
     labelB: 'Three words that describe how it feels',
     buildNarrative: ([a = '', b = '', c = '', d = '']) =>
-      `Something has shifted. I'm not sure exactly when.\n\nNow I'm ${a || '…'}.\n\nI feel ${b || '…'}. ${c || '…'}. ${d || '…'}.\n\nThere's more room in me than there used to be. And I'm using it.`,
+      `Something has shifted. I'm not sure exactly when.\n\nNow I'm ${lc(a) || '…'}.\n\nI feel ${lc(b) || '…'}. ${uc(c) || '…'}. ${uc(d) || '…'}.\n\nThere's more room in me than there used to be. And I'm using it.`,
   },
 };
 
