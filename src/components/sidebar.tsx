@@ -4,9 +4,8 @@ import { useMode, type View } from '@/context/mode-provider';
 
 const NAV: { id: View | 'insights'; icon: string; label: string }[] = [
   { id: 'sanctuary', icon: 'spa', label: 'Sanctuary' },
-  { id: 'path', icon: 'auto_awesome', label: 'Path' },
   { id: 'insights', icon: 'insights', label: 'Insights' },
-  { id: 'open', icon: 'wb_sunny', label: 'Open' },
+  { id: 'open', icon: 'wb_sunny', label: 'Library' },
 ];
 
 export default function Sidebar() {

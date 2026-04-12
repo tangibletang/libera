@@ -142,7 +142,7 @@ function CurrentNode({ node, onClick }: { node: LevelNode; onClick: () => void }
         onClick={onClick}
         className="px-8 py-2.5 bg-gradient-to-r from-primary to-primary-dim text-on-primary-fixed font-bold rounded-xl shadow-[0_4px_20px_rgba(205,197,240,0.12)] hover:shadow-[0_4px_30px_rgba(205,197,240,0.2)] transition-all duration-500 active:scale-95 text-sm"
       >
-        Start Session
+        Start Training
       </button>
     </div>
   );

@@ -1,20 +1,19 @@
 'use client';
 import { createContext, useContext, useState, ReactNode } from 'react';
 
-export type View = 'sanctuary' | 'path' | 'open';
+export type View = 'sanctuary' | 'open';
 
 type ModeCtxVal = {
   view: View;
   setView: (v: View) => void;
-  /** Convenience: 'path' if view is sanctuary or path, 'open' if open */
-  mode: 'path' | 'open';
+  mode: 'sanctuary' | 'open';
 };
 
 const ModeCtx = createContext<ModeCtxVal | null>(null);
 
 export function ModeProvider({ children }: { children: ReactNode }) {
   const [view, setView] = useState<View>('sanctuary');
-  const mode = view === 'open' ? 'open' : 'path';
+  const mode = view === 'open' ? 'open' : 'sanctuary';
   return (
     <ModeCtx.Provider value={{ view, setView, mode }}>
       {children}

@@ -2,7 +2,7 @@
 
 const LIBRARY = [
   { icon: 'touch_app', title: 'EFT', desc: 'Emotional Freedom Technique for immediate somatic release.', duration: '5 MINS', tint: 'text-secondary' },
-  { icon: 'self_improvement', title: 'Meditation', desc: 'Guided sessions to foster deep celestial stillness and focus.', duration: '12 MINS', tint: 'text-tertiary' },
+  { icon: 'self_improvement', title: 'Meditation', desc: 'Guided practices to foster deep celestial stillness and focus.', duration: '12 MINS', tint: 'text-tertiary' },
   { icon: 'edit_note', title: 'Reflection', desc: 'Structured journaling to navigate your internal landscape.', duration: '8 MINS', tint: 'text-primary-dim' },
   { icon: 'air', title: 'Breathwork', desc: 'Rhythmic patterns to regulate your autonomic nervous system.', duration: '3 MINS', tint: 'text-rose' },
 ];
@@ -52,10 +52,10 @@ export default function OpenMode() {
         </div>
       </section>
 
-      {/* Exercise Library */}
+      {/* Practice Library */}
       <section className="mb-16">
         <div className="flex justify-between items-baseline mb-8">
-          <h2 className="text-2xl font-headline font-bold text-on-surface">Exercise Library</h2>
+          <h2 className="text-2xl font-headline font-bold text-on-surface">Practice Library</h2>
           <button className="text-tertiary text-sm hover:underline">View All</button>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">

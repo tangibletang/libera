@@ -40,7 +40,7 @@ export default function InsightsPage() {
         <h2 className="font-display text-xl text-ink">Weekly reflection</h2>
         <p className="mt-3 text-sm text-ink-soft leading-relaxed max-w-2xl">
           Your focus windows are consistent across the week. HRV dips on Mondays — consider a
-          longer breathwork session to smooth the transition into the week.
+          longer breathwork practice to smooth the transition into the week.
         </p>
       </section>
     </div>

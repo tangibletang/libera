@@ -263,7 +263,7 @@ function createSingingBowlSound(ctx: AudioContext, dest: AudioNode) {
 function useAmbientAudio() {
   const ctxRef = useRef<AudioContext | null>(null);
   const [playing, setPlaying] = useState(false);
-  const [currentTrack, setCurrentTrack] = useState<AmbientTrack>('rain');
+  const [currentTrack, setCurrentTrack] = useState<AmbientTrack>('cello');
   const [menuOpen, setMenuOpen] = useState(false);
 
   const stop = useCallback(() => {
@@ -806,8 +806,8 @@ function BreathworkStep({
 
       <p className="font-headline font-bold text-2xl text-primary">{phase}</p>
       <p className="text-on-surface-variant/40 text-sm">
-        {inhale}s in{holdIn > 0 ? ` \u00B7 ${holdIn}s hold` : ''} \u00B7 {exhale}s out
-        {holdOut > 0 ? ` \u00B7 ${holdOut}s hold` : ''}
+        {inhale}s in{holdIn > 0 ? ` · ${holdIn}s hold` : ''} · {exhale}s out
+        {holdOut > 0 ? ` · ${holdOut}s hold` : ''}
       </p>
     </div>
   );
@@ -1073,7 +1073,7 @@ function CompletionScreen({ level, onClose }: { level: number; onClose: () => vo
       </motion.div>
 
       <div className="text-center">
-        <h3 className="font-headline font-bold text-2xl text-on-surface">Session Complete</h3>
+        <h3 className="font-headline font-bold text-2xl text-on-surface">Training Complete</h3>
         <p className="text-on-surface-variant/50 text-sm mt-1">Level {level}</p>
       </div>
 
