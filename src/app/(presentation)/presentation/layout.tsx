@@ -4,8 +4,8 @@ import { Inter } from 'next/font/google';
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 
 export const metadata: Metadata = {
-  title: 'Agency Health — Presentation',
-  description: 'The space between stimulus and response.',
+  title: 'Libera — Presentation',
+  description: 'Find the freedom to shape your life.',
 };
 
 export default function PresentationLayout({ children }: { children: React.ReactNode }) {

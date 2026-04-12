@@ -12,8 +12,8 @@ const slides: SlideProps[] = [
   {
     type: 'title',
     badge: 'Hack Dartmouth X',
-    heading: 'Agency Health',
-    subtitle: 'The space between stimulus and response is where your agency lives.',
+    heading: 'Libera',
+    subtitle: 'Find the freedom to shape your life.',
     tags: [
       { label: 'Breathwork', color: 'purple' },
       { label: 'EFT', color: 'pink' },
@@ -26,9 +26,9 @@ const slides: SlideProps[] = [
     type: 'cards',
     heading: ['The ', { text: 'Problem', accent: 'pink' }],
     cards: [
-      { icon: 'smartphone', title: 'Dopamine Hijacking', body: 'Apps are designed to capture attention, not cultivate wellbeing. The average person checks their phone 96 times per day.' },
-      { icon: 'psychology_alt', title: 'Reactive Living', body: 'Without tools to pause, people react impulsively to stress instead of responding with intention and clarity.' },
       { icon: 'extension', title: 'Fragmented Wellness', body: 'Meditation, breathwork, therapy techniques, and journaling exist in separate silos with no unified practice.' },
+      { icon: 'psychology_alt', title: 'Reactive Living', body: 'Without tools to pause, people react impulsively to stress instead of responding with intention and clarity.' },
+      { icon: 'smartphone', title: 'Dopamine Hijacking', body: 'Apps are designed to capture attention, not cultivate wellbeing. The average person checks their phone 96 times per day.' },
     ],
   },
   // 3 — Solution
@@ -162,14 +162,14 @@ const slides: SlideProps[] = [
     type: 'quote',
     quote: '"Between stimulus and response there is a space. In that space is our power to choose our response. In our response lies our growth and our freedom."',
     author: 'Viktor Frankl',
-    footer: 'Agency Health exists in that space.',
+    footer: 'Libera exists in that space.',
   },
   // 12 — Thank You
   {
     type: 'title',
     badge: 'Hack Dartmouth X',
     heading: 'Thank You',
-    subtitle: 'Agency Health — Reclaim the space between stimulus and response.',
+    subtitle: 'Libera — Find the freedom to shape your life.',
     tags: [
       { label: 'Web + Mobile', color: 'purple' },
       { label: 'Evidence-Based', color: 'pink' },
