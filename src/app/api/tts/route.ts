@@ -25,10 +25,11 @@ export async function POST(req: NextRequest) {
         text,
         model_id: 'eleven_flash_v2_5',
         voice_settings: {
-          stability: 0.55,
-          similarity_boost: 0.75,
+          // Calmer defaults for a more soothing delivery
+          stability: 0.82,
+          similarity_boost: 0.62,
           style: 0.0,
-          use_speaker_boost: true,
+          use_speaker_boost: false,
         },
       }),
     },

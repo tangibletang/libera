@@ -5,7 +5,7 @@ import { generateLevels, PACKAGES, type LevelNode, type PackageId } from '@/lib/
 import BreakModal from './break-modal';
 
 // ── Zigzag x-offset pattern (repeating 5-position wave) ──
-const ZIGZAG = [0, -30, 0, 30, 0];
+const ZIGZAG = [0, -36, 0, 36, 0];
 
 function getOffset(index: number): number {
   return ZIGZAG[index % ZIGZAG.length];
@@ -23,6 +23,13 @@ export default function PathMode() {
   const [activePackage, setActivePackage] = useState<PackageId | null>(null);
   const [activeLevel, setActiveLevel] = useState<number | null>(null);
   const currentRef = useRef<HTMLDivElement>(null);
+  const containerRef = useRef<HTMLDivElement>(null);
+  const nodeRefs = useRef<(HTMLDivElement | null)[]>([]);
+  const [pathData, setPathData] = useState<{
+    width: number;
+    height: number;
+    points: { x: number; y: number }[];
+  }>({ width: 0, height: 0, points: [] });
 
   const levels = useMemo(() => generateLevels(completedCount), [completedCount]);
 
@@ -32,6 +39,41 @@ export default function PathMode() {
       currentRef.current.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
   }, []);
+
+  // Measure actual node centers so connector lines align with rendered nodes.
+  useEffect(() => {
+    const updatePath = () => {
+      const container = containerRef.current;
+      if (!container) return;
+
+      const containerRect = container.getBoundingClientRect();
+      const points = levels
+        .map((_, i) => {
+          const node = nodeRefs.current[i];
+          if (!node) return null;
+          const rect = node.getBoundingClientRect();
+          return {
+            x: rect.left - containerRect.left + rect.width / 2,
+            y: rect.top - containerRect.top + rect.height / 2,
+          };
+        })
+        .filter((p): p is { x: number; y: number } => p !== null);
+
+      setPathData({
+        width: container.clientWidth,
+        height: container.scrollHeight,
+        points,
+      });
+    };
+
+    updatePath();
+    window.addEventListener('resize', updatePath);
+    const id = window.setTimeout(updatePath, 0);
+    return () => {
+      window.clearTimeout(id);
+      window.removeEventListener('resize', updatePath);
+    };
+  }, [levels, activeLevel]);
 
   function handleNodeClick(node: LevelNode) {
     if (node.state === 'locked') return;
@@ -45,9 +87,9 @@ export default function PathMode() {
       <div className="fixed top-[20%] -left-[10%] w-[500px] h-[500px] pointer-events-none" style={{ background: 'radial-gradient(circle at 50% 50%, rgba(61, 26, 40, 0.4) 0%, transparent 70%)' }} />
       <div className="fixed bottom-[10%] -right-[5%] w-[600px] h-[600px] pointer-events-none" style={{ background: 'radial-gradient(circle at 50% 50%, rgba(212, 165, 116, 0.06) 0%, transparent 60%)' }} />
 
-      <div className="relative max-w-md mx-auto py-8 pb-24">
+      <div ref={containerRef} className="relative max-w-md mx-auto py-8 pb-24">
         {/* SVG dashed path connecting nodes */}
-        <SVGPath levels={levels} />
+        <SVGPath width={pathData.width} height={pathData.height} points={pathData.points} />
 
         {/* Level nodes */}
         <div className="relative flex flex-col items-center gap-6">
@@ -65,8 +107,13 @@ export default function PathMode() {
                   </div>
                 )}
                 <div
-                  ref={node.state === 'current' ? currentRef : undefined}
-                  style={{ transform: `translateX(${getOffset(i)}%)` }}
+                  ref={(el) => {
+                    nodeRefs.current[i] = el;
+                    if (node.state === 'current') {
+                      currentRef.current = el;
+                    }
+                  }}
+                  style={{ transform: `translateX(${getOffset(i)}px)` }}
                   className="transition-transform duration-500"
                 >
                   {node.state === 'completed' && (
@@ -161,38 +208,41 @@ function LockedNode({ node }: { node: LevelNode }) {
 }
 
 // ── SVG dashed path behind nodes ──
-function SVGPath({ levels }: { levels: LevelNode[] }) {
-  // Approximate node positions for bezier curves
-  const NODE_GAP = 96; // ~gap-6 + node size
-  const CENTER_X = 200;
-  const START_Y = 60;
-
-  const points = levels.map((_, i) => {
-    const x = CENTER_X + (getOffset(i) / 100) * 160;
-    const y = START_Y + i * NODE_GAP;
-    return { x, y };
-  });
+function SVGPath({
+  width,
+  height,
+  points,
+}: {
+  width: number;
+  height: number;
+  points: { x: number; y: number }[];
+}) {
+  if (points.length < 2 || width <= 0 || height <= 0) return null;
 
   let d = `M ${points[0].x} ${points[0].y}`;
   for (let i = 1; i < points.length; i++) {
     const prev = points[i - 1];
     const curr = points[i];
     const cpY = (prev.y + curr.y) / 2;
-    d += ` Q ${prev.x} ${cpY}, ${curr.x} ${curr.y}`;
+    d += ` Q ${prev.x} ${cpY} ${curr.x} ${curr.y}`;
   }
-
-  const totalH = START_Y + levels.length * NODE_GAP + 100;
 
   return (
     <svg
-      className="absolute top-0 left-1/2 -translate-x-1/2 w-full pointer-events-none"
-      style={{ height: totalH }}
-      viewBox={`0 0 400 ${totalH}`}
+      className="absolute inset-0 w-full h-full pointer-events-none"
+      viewBox={`0 0 ${width} ${height}`}
       fill="none"
-      preserveAspectRatio="xMidYMin meet"
+      preserveAspectRatio="none"
     >
       <defs>
-        <linearGradient id="path-grad" x1="200" y1="0" x2="200" y2={totalH} gradientUnits="userSpaceOnUse">
+        <linearGradient
+          id="path-grad"
+          x1={width / 2}
+          y1="0"
+          x2={width / 2}
+          y2={height}
+          gradientUnits="userSpaceOnUse"
+        >
           <stop stopColor="#cdc5f0" />
           <stop offset="1" stopColor="#d4a574" />
         </linearGradient>
