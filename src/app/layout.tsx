@@ -10,7 +10,7 @@ import BottomNav from '@/components/bottom-nav';
 const nunito = Nunito({ variable: '--font-nunito', subsets: ['latin'] });
 
 export const metadata: Metadata = {
-  title: 'AgencyHealth',
+  title: 'Libera',
   description: 'The space between stimulus and response.',
 };
 

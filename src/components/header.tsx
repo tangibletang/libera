@@ -6,7 +6,7 @@ export default function Header() {
     <header className="max-w-xl mx-auto px-6 pt-10 pb-6">
       <div className="flex items-baseline justify-between gap-4">
         <Link href="/" className="font-headline text-xl text-ink lowercase">
-          agencyhealth
+          libera
         </Link>
         <Link
           href="/settings"

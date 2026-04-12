@@ -15,7 +15,7 @@ export default function Topbar() {
       <div className="flex justify-between items-center px-8 py-6 w-full max-w-7xl mx-auto">
         <div className="flex items-center gap-8">
           <Link href="/" className="text-on-surface font-bold text-lg font-headline">
-            AgencyHealth
+            Libera
           </Link>
           {/* Streak pill */}
           <div className="hidden md:flex items-center gap-2 bg-surface-container-high px-4 py-2 rounded-full glow-edge-warm">

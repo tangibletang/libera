@@ -33,7 +33,7 @@ export default function Sidebar() {
   return (
     <aside className="hidden md:flex flex-col h-screen sticky top-0 w-64 p-8 gap-12 bg-surface-container-low transition-colors">
       <div className="flex flex-col gap-1 mt-20">
-        <h1 className="text-on-surface font-bold text-xl font-headline tracking-wide">AgencyHealth</h1>
+        <h1 className="text-on-surface font-bold text-xl font-headline tracking-wide">Libera</h1>
         <p className="text-tertiary text-xs font-medium">5 Day Streak</p>
       </div>
 
