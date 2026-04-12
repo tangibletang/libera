@@ -7,6 +7,9 @@ import {
   type PackageId,
   type StepId,
 } from '@/lib/session-data';
+import { EFT_CONFIGS, screenForNegativity } from '@/lib/eft-config';
+import { useSessionStore } from '@/lib/session-store';
+import { useTTS } from '@/lib/use-tts';
 
 // ── Props ──
 interface BreakModalProps {
@@ -21,7 +24,7 @@ interface SessionState {
   secondsRemaining: number;
   moodValue: number; // 0–100 continuous
   journal: { q1: string; q2: string; q3: string };
-  sensoryAnswers: [string, string, string];
+  eftAnswers: string[]; // [A, B, C, D] — up to 4 slots
   completed: boolean;
 }
 
@@ -31,7 +34,7 @@ type SessionAction =
   | { type: 'TICK' }
   | { type: 'SET_MOOD'; value: number }
   | { type: 'UPDATE_JOURNAL'; field: 'q1' | 'q2' | 'q3'; value: string }
-  | { type: 'UPDATE_SENSORY'; index: number; value: string }
+  | { type: 'UPDATE_EFT'; index: number; value: string }
   | { type: 'COMPLETE' };
 
 function sessionReducer(state: SessionState, action: SessionAction): SessionState {
@@ -53,10 +56,10 @@ function sessionReducer(state: SessionState, action: SessionAction): SessionStat
       return { ...state, moodValue: action.value };
     case 'UPDATE_JOURNAL':
       return { ...state, journal: { ...state.journal, [action.field]: action.value } };
-    case 'UPDATE_SENSORY': {
-      const answers = [...state.sensoryAnswers] as [string, string, string];
+    case 'UPDATE_EFT': {
+      const answers = [...state.eftAnswers];
       answers[action.index] = action.value;
-      return { ...state, sensoryAnswers: answers };
+      return { ...state, eftAnswers: answers };
     }
     case 'COMPLETE':
       return { ...state, completed: true };
@@ -71,7 +74,7 @@ function initState(): SessionState {
     secondsRemaining: STEPS[0].duration,
     moodValue: 50,
     journal: { q1: '', q2: '', q3: '' },
-    sensoryAnswers: ['', '', ''],
+    eftAnswers: ['', '', '', ''],
     completed: false,
   };
 }
@@ -335,6 +338,7 @@ export default function BreakModal({ packageId, level, onClose }: BreakModalProp
   const ambient = useAmbientAudio();
   const audioMenuRef = useRef<HTMLDivElement>(null);
   const [direction, setDirection] = useState(1); // 1 = forward, -1 = backward
+  const { saveSession } = useSessionStore();
 
   // Close audio menu on outside click
   useEffect(() => {
@@ -370,11 +374,18 @@ export default function BreakModal({ packageId, level, onClose }: BreakModalProp
   const handleNext = useCallback(() => {
     setDirection(1);
     if (stepIndex === STEPS.length - 1) {
+      saveSession({
+        date: new Date().toISOString(),
+        packageId,
+        mood: state.moodValue,
+        eftAnswers: state.eftAnswers,
+        journal: state.journal,
+      });
       dispatch({ type: 'COMPLETE' });
     } else {
       dispatch({ type: 'NEXT_STEP' });
     }
-  }, [stepIndex]);
+  }, [stepIndex, packageId, state, saveSession]);
 
   const handlePrev = useCallback(() => {
     if (stepIndex > 0) {
@@ -416,7 +427,7 @@ export default function BreakModal({ packageId, level, onClose }: BreakModalProp
           animate={{ y: 0, opacity: 1 }}
           exit={{ y: 20, opacity: 0 }}
           transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-          className="glass-panel rounded-2xl shadow-2xl glow-edge w-full max-w-lg max-h-[90vh] overflow-hidden flex flex-col"
+          className="glass-panel rounded-2xl shadow-2xl glow-edge w-full max-w-lg max-h-[90vh] flex flex-col"
           onClick={(e) => e.stopPropagation()}
         >
           {/* ── Header ── */}
@@ -446,7 +457,7 @@ export default function BreakModal({ packageId, level, onClose }: BreakModalProp
                         animate={{ opacity: 1, y: 0, scale: 1 }}
                         exit={{ opacity: 0, y: -4, scale: 0.95 }}
                         transition={{ duration: 0.15 }}
-                        className="absolute right-0 top-full mt-2 w-60 glass-panel rounded-xl border border-outline-variant/15 shadow-2xl z-50 overflow-hidden"
+                        className="absolute right-0 top-full mt-2 w-60 bg-surface-container-highest rounded-xl border border-outline-variant/20 shadow-2xl z-[100] overflow-hidden"
                       >
                         <div className="p-3 border-b border-outline-variant/10 flex items-center justify-between">
                           <span className="text-xs font-label uppercase tracking-[0.1em] text-on-surface-variant/50">
@@ -542,10 +553,8 @@ export default function BreakModal({ packageId, level, onClose }: BreakModalProp
                   {currentStep.id === 'eft' && (
                     <EFTStep
                       packageId={packageId}
-                      secondsRemaining={secondsRemaining}
-                      totalDuration={STEPS[3].duration}
-                      sensoryAnswers={state.sensoryAnswers}
-                      onUpdateSensory={(i, v) => dispatch({ type: 'UPDATE_SENSORY', index: i, value: v })}
+                      eftAnswers={state.eftAnswers}
+                      onUpdateEft={(i, v) => dispatch({ type: 'UPDATE_EFT', index: i, value: v })}
                       onNext={handleNext}
                     />
                   )}
@@ -660,7 +669,7 @@ function MoodStep({
     <div className="flex flex-col items-center gap-8 py-6">
       <div className="text-center">
         <h3 className="font-headline font-bold text-2xl text-on-surface mb-2">How are you feeling?</h3>
-        <p className="text-on-surface-variant/60 text-sm">Slide to capture how you feel right now</p>
+        <p className="text-on-surface-variant/75 text-sm">Slide to capture how you feel right now</p>
       </div>
 
       <StepTimer seconds={secondsRemaining} />
@@ -741,23 +750,41 @@ function BreathworkStep({
   const elapsed = totalDuration - secondsRemaining;
   const inCycle = elapsed % cycleLen;
 
+  // Phase label — updates per second, fine for text
   let phase: string;
-  let scale: number;
-
   if (inCycle < inhale) {
     phase = 'Breathe In';
-    scale = 1 + (inCycle / inhale) * 0.5;
   } else if (holdIn > 0 && inCycle < inhale + holdIn) {
     phase = 'Hold';
-    scale = 1.5;
   } else if (inCycle < inhale + holdIn + exhale) {
     phase = 'Breathe Out';
-    const t = (inCycle - inhale - holdIn) / exhale;
-    scale = 1.5 - t * 0.5;
   } else {
     phase = holdOut > 0 ? 'Hold' : 'Breathe In';
-    scale = 1;
   }
+
+  // Smooth keyframe animation — driven by framer-motion, not the second ticker
+  const scaleValues: number[] = [1, 1.5];
+  const timeValues: number[] = [0, inhale / cycleLen];
+  const easeValues: import('framer-motion').Easing[] = ['easeInOut'];
+  if (holdIn > 0) {
+    scaleValues.push(1.5);
+    timeValues.push((inhale + holdIn) / cycleLen);
+    easeValues.push('linear');
+  }
+  scaleValues.push(1);
+  timeValues.push((inhale + holdIn + exhale) / cycleLen);
+  easeValues.push('easeInOut');
+  if (holdOut > 0) {
+    scaleValues.push(1);
+    timeValues.push(1);
+    easeValues.push('linear');
+  }
+  const breathTransition = {
+    duration: cycleLen,
+    repeat: Infinity,
+    ease: easeValues,
+    times: timeValues,
+  };
 
   return (
     <div className="flex flex-col items-center gap-5 py-4">
@@ -778,37 +805,37 @@ function BreathworkStep({
         </span>
       </div>
 
-      {/* Diaphragmatic breathing instruction */}
-      {pkg.breathInstruction && (
-        <p className="text-xs text-on-surface-variant/50 text-center max-w-[300px] leading-relaxed px-4 py-2 rounded-lg bg-surface-container/40 border border-outline-variant/10">
-          {pkg.breathInstruction}
-        </p>
-      )}
-
       {/* Breathing circle */}
       <div className="relative flex items-center justify-center w-48 h-48">
         <motion.div
           className="absolute inset-0 rounded-full bg-primary/5"
-          animate={{ scale }}
-          transition={{ duration: 0.8, ease: 'easeInOut' }}
+          animate={{ scale: scaleValues }}
+          transition={breathTransition}
         />
         <motion.div
           className="absolute w-32 h-32 rounded-full border-2 border-primary/20"
-          animate={{ scale }}
-          transition={{ duration: 0.8, ease: 'easeInOut' }}
+          animate={{ scale: scaleValues }}
+          transition={breathTransition}
         />
         <motion.div
           className="w-20 h-20 rounded-full bg-gradient-to-br from-primary/30 to-tertiary/20"
-          animate={{ scale }}
-          transition={{ duration: 0.8, ease: 'easeInOut' }}
+          animate={{ scale: scaleValues }}
+          transition={breathTransition}
         />
       </div>
 
       <p className="font-headline font-bold text-2xl text-primary">{phase}</p>
-      <p className="text-on-surface-variant/40 text-sm">
+      <p className="text-on-surface-variant/75 text-sm">
         {inhale}s in{holdIn > 0 ? ` · ${holdIn}s hold` : ''} · {exhale}s out
         {holdOut > 0 ? ` · ${holdOut}s hold` : ''}
       </p>
+
+      {/* Diaphragmatic breathing instruction */}
+      {pkg.breathInstruction && (
+        <p className="text-xs text-on-surface-variant/85 text-center max-w-[300px] leading-relaxed px-4 py-2 rounded-lg bg-surface-container/40 border border-outline-variant/10">
+          {pkg.breathInstruction}
+        </p>
+      )}
     </div>
   );
 }
@@ -817,7 +844,7 @@ function BreathworkStep({
 function BreathWatchingStep({ secondsRemaining }: { secondsRemaining: number }) {
   return (
     <div className="flex flex-col items-center gap-10 py-8">
-      <h3 className="font-headline text-xl text-on-surface-variant/70 text-center leading-relaxed">
+      <h3 className="font-headline text-xl text-on-surface-variant/85 text-center leading-relaxed">
         Simply observe your breath
       </h3>
 
@@ -835,111 +862,199 @@ function BreathWatchingStep({ secondsRemaining }: { secondsRemaining: number }) 
         {formatTime(secondsRemaining)}
       </span>
 
-      <p className="text-on-surface-variant/30 text-xs text-center max-w-[240px]">
+      <p className="text-on-surface-variant/75 text-xs text-center max-w-[240px]">
         No technique. No counting. Just awareness.
       </p>
     </div>
   );
 }
 
-// ── Step 3: EFT Visualization (with sensory inputs + first-person playback) ──
+// ── Step 3: EFT Practice ──
 function EFTStep({
   packageId,
-  secondsRemaining,
-  totalDuration,
-  sensoryAnswers,
-  onUpdateSensory,
+  eftAnswers,
+  onUpdateEft,
   onNext,
 }: {
   packageId: PackageId;
-  secondsRemaining: number;
-  totalDuration: number;
-  sensoryAnswers: [string, string, string];
-  onUpdateSensory: (index: number, value: string) => void;
+  eftAnswers: string[];
+  onUpdateEft: (index: number, value: string) => void;
   onNext: () => void;
 }) {
-  const pkg = PACKAGES[packageId];
-  const elapsed = totalDuration - secondsRemaining;
+  const config = EFT_CONFIGS[packageId];
+  type Phase = 'countdown' | 'inputs' | 'playback';
+  const [phase, setPhase] = useState<Phase>('countdown');
+  const [countdown, setCountdown] = useState(10);
+  const [errors, setErrors] = useState([false, false, false, false]);
+  const [carouselIndex, setCarouselIndex] = useState(0);
+  const [muted, setMuted] = useState(false);
 
-  const [showPlayback, setShowPlayback] = useState(false);
-  const [ttsActive, setTtsActive] = useState(false);
-  const [ttsMuted, setTtsMuted] = useState(false);
+  const promptTts = useTTS();
+  const narrativeTts = useTTS();
 
-  // Switch to playback when timer ends
+  const inputARef = useRef<HTMLInputElement>(null);
+  const inputBRef = useRef<HTMLInputElement>(null);
+  const carouselRef0 = useRef<HTMLInputElement>(null);
+  const carouselRef1 = useRef<HTMLInputElement>(null);
+  const carouselRef2 = useRef<HTMLInputElement>(null);
+  const carouselRefs = [carouselRef0, carouselRef1, carouselRef2];
+
+  // ── 10-second countdown before revealing inputs ──
   useEffect(() => {
-    if (secondsRemaining === 0 && !showPlayback) {
-      setShowPlayback(true);
-    }
-  }, [secondsRemaining, showPlayback]);
+    if (phase !== 'countdown') return;
+    if (countdown <= 0) { setPhase('inputs'); return; }
+    const id = setTimeout(() => setCountdown((c) => c - 1), 1000);
+    return () => clearTimeout(id);
+  }, [phase, countdown]);
 
-  // Compose first-person narrative from prompt + user sensory answers
-  const narrative = useMemo(() => {
-    let text = pkg.eftFirstPerson;
-    const filled = sensoryAnswers.filter((a) => a.trim());
-    if (filled.length > 0) {
-      text += '\n\n' + filled.join('. ') + '.';
-    }
-    return text;
-  }, [pkg.eftFirstPerson, sensoryAnswers]);
-
-  // TTS playback
+  // Auto-read the prompt during countdown
   useEffect(() => {
-    if (!showPlayback || ttsMuted) {
-      window.speechSynthesis?.cancel();
-      setTtsActive(false);
-      return;
-    }
-    const utterance = new SpeechSynthesisUtterance(narrative);
-    utterance.rate = 0.85;
-    utterance.pitch = 0.95;
-    utterance.onend = () => setTtsActive(false);
-    utterance.onstart = () => setTtsActive(true);
-    window.speechSynthesis.speak(utterance);
-    return () => {
-      window.speechSynthesis.cancel();
-    };
-  }, [showPlayback, ttsMuted, narrative]);
+    if (phase === 'countdown' && !muted) promptTts.speak(config.prompt);
+    if (phase !== 'countdown') promptTts.stop();
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [phase]);
 
-  const isVisualizePhase = elapsed >= 55 && secondsRemaining > 0;
+  // Focus first input when inputs phase starts
+  useEffect(() => {
+    if (phase === 'inputs') setTimeout(() => inputARef.current?.focus(), 300);
+  }, [phase]);
+
+  // Focus active carousel input when slide changes
+  useEffect(() => {
+    if (phase === 'inputs') setTimeout(() => carouselRefs[carouselIndex]?.current?.focus(), 200);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [carouselIndex, phase]);
+
+  // Narrative
+  const narrative = useMemo(() => config.buildNarrative(eftAnswers), [config, eftAnswers]);
+
+  // Auto-play narrative on entering playback phase
+  useEffect(() => {
+    if (phase === 'playback' && !muted) narrativeTts.speak(narrative);
+    if (phase !== 'playback') narrativeTts.stop();
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [phase]);
+
+  // Validate all relevant inputs, then advance to playback
+  function handleSubmit() {
+    const count = config.inputType === 'two-singles' ? 2 : 4;
+    const newErrors = Array.from({ length: count }, (_, i) =>
+      screenForNegativity(eftAnswers[i] ?? '')
+    );
+    setErrors([...newErrors, false, false, false].slice(0, 4) as boolean[]);
+    if (newErrors.some(Boolean)) return;
+    setPhase('playback');
+  }
+
+  function clearError(i: number) {
+    setErrors((prev) => { const n = [...prev]; n[i] = false; return n; });
+  }
+
+  // ── Countdown phase ──
+  if (phase === 'countdown') {
+    return (
+      <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="flex flex-col gap-6 py-4">
+        <div className="text-center">
+          <p className="text-xs font-label uppercase tracking-[0.15em] text-on-surface-variant/50 mb-1">EFT Practice</p>
+          <h3 className="font-headline font-bold text-xl text-on-surface">{PACKAGES[packageId].label}</h3>
+        </div>
+
+        <p className="text-base leading-relaxed text-on-surface-variant/85 italic text-center px-4">
+          &ldquo;{config.prompt}&rdquo;
+        </p>
+
+        <div className="flex flex-col items-center gap-3 mt-2">
+          <span className="material-symbols-outlined text-2xl text-primary/40">visibility_off</span>
+
+          {/* Voice status / mute toggle */}
+          <button
+            onClick={() => {
+              const next = !muted;
+              setMuted(next);
+              if (next) promptTts.stop();
+              else promptTts.speak(config.prompt);
+            }}
+            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-label transition-all duration-300 ${
+              muted
+                ? 'bg-surface-container-high text-on-surface-variant/40 border border-outline-variant/10'
+                : 'bg-primary/10 text-primary/70 border border-primary/20'
+            }`}
+          >
+            <span className="material-symbols-outlined text-sm">
+              {muted ? 'voice_over_off' : promptTts.state === 'loading' ? 'hourglass_empty' : 'record_voice_over'}
+            </span>
+            {muted ? 'Muted' : promptTts.state === 'loading' ? 'Loading…' : promptTts.state === 'playing' ? 'Speaking…' : 'Voice on'}
+          </button>
+
+          {/* Circular countdown */}
+          <div className="relative w-14 h-14 mt-1">
+            <svg className="w-full h-full -rotate-90" viewBox="0 0 56 56">
+              <circle cx="28" cy="28" r="22" fill="none" strokeWidth="3" className="stroke-surface-variant" />
+              <motion.circle
+                cx="28" cy="28" r="22" fill="none" strokeWidth="3"
+                className="stroke-primary" strokeLinecap="round"
+                strokeDasharray={2 * Math.PI * 22}
+                animate={{ strokeDashoffset: 2 * Math.PI * 22 * (countdown / 10) }}
+                transition={{ duration: 0.9, ease: 'linear' }}
+              />
+            </svg>
+            <span className="absolute inset-0 flex items-center justify-center font-mono text-lg font-bold text-primary">
+              {countdown}
+            </span>
+          </div>
+        </div>
+      </motion.div>
+    );
+  }
 
   // ── Playback phase ──
-  if (showPlayback) {
+  if (phase === 'playback') {
     return (
-      <div className="flex flex-col gap-5 py-4">
-        <div className="flex justify-between items-center">
-          <div>
-            <p className="text-xs font-label uppercase tracking-[0.15em] text-on-surface-variant/50 mb-1">Your Narrative</p>
-            <h3 className="font-headline font-bold text-xl text-on-surface">First-Person Playback</h3>
-          </div>
+      <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} className="flex flex-col gap-5 py-4">
+        <div className="text-center">
+          <p className="text-xs font-label uppercase tracking-[0.15em] text-on-surface-variant/50 mb-2">Your Narrative</p>
+          <p className="font-headline text-lg text-on-surface/60 italic">Close your eyes: it is the future&hellip;</p>
+        </div>
+
+        <div className="flex justify-end">
           <button
-            onClick={() => setTtsMuted(!ttsMuted)}
+            onClick={() => {
+              const next = !muted;
+              setMuted(next);
+              if (next) narrativeTts.stop();
+              else narrativeTts.speak(narrative);
+            }}
             className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-label transition-all duration-300 ${
-              ttsMuted
+              muted
                 ? 'bg-surface-container-high text-on-surface-variant/50 border border-outline-variant/15'
                 : 'bg-primary/15 text-primary border border-primary/25'
             }`}
           >
-            <span className="material-symbols-outlined text-sm">{ttsMuted ? 'voice_over_off' : 'record_voice_over'}</span>
-            {ttsMuted ? 'Muted' : 'Reading'}
+            <span className="material-symbols-outlined text-sm">
+              {muted ? 'voice_over_off' : 'record_voice_over'}
+            </span>
+            {muted ? 'Muted' : narrativeTts.state === 'loading' ? 'Loading…' : 'Reading'}
           </button>
         </div>
 
-        {ttsActive && !ttsMuted && (
+        {narrativeTts.state === 'loading' && (
           <div className="flex items-center gap-2">
-            <motion.div
-              className="w-2 h-2 rounded-full bg-primary"
-              animate={{ opacity: [1, 0.3, 1] }}
-              transition={{ duration: 1.5, repeat: Infinity }}
-            />
-            <span className="text-xs text-primary/70">Reading aloud...</span>
+            <motion.div className="w-2 h-2 rounded-full bg-primary/40" animate={{ opacity: [0.4, 1, 0.4] }} transition={{ duration: 1, repeat: Infinity }} />
+            <span className="text-xs text-on-surface-variant/50">Preparing voice&hellip;</span>
+          </div>
+        )}
+        {narrativeTts.state === 'playing' && (
+          <div className="flex items-center gap-2">
+            <motion.div className="w-2 h-2 rounded-full bg-primary" animate={{ opacity: [1, 0.3, 1] }} transition={{ duration: 1.5, repeat: Infinity }} />
+            <span className="text-xs text-primary/70">Reading aloud&hellip;</span>
           </div>
         )}
 
         <motion.p
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          transition={{ duration: 1 }}
-          className="text-base leading-relaxed text-on-surface-variant font-light italic whitespace-pre-line"
+          transition={{ duration: 1.2, delay: 0.3 }}
+          className="text-base leading-relaxed text-on-surface-variant/85 font-light italic whitespace-pre-line"
         >
           {narrative}
         </motion.p>
@@ -950,59 +1065,173 @@ function EFTStep({
         >
           Continue to Journal
         </button>
-      </div>
+      </motion.div>
     );
   }
 
-  // ── Visualize phase (eyes closed) ──
-  if (isVisualizePhase) {
-    return (
-      <div className="flex flex-col items-center gap-6 py-8">
-        <div className="text-center mb-2">
-          <p className="text-xs font-label uppercase tracking-[0.15em] text-on-surface-variant/50 mb-1">EFT Visualization</p>
-          <h3 className="font-headline font-bold text-xl text-on-surface">{pkg.label}</h3>
-        </div>
-        <StepTimer seconds={secondsRemaining} />
-        <span className="material-symbols-outlined text-4xl text-primary/60">visibility_off</span>
-        <p className="font-headline text-xl text-on-surface/70 text-center">Close your eyes and visualize</p>
-        <span className="font-mono text-3xl tabular-nums text-on-surface/20">{formatTime(secondsRemaining)}</span>
-      </div>
-    );
-  }
+  // ── Inputs phase ──
+  const isCarousel = config.inputType === 'single-plus-carousel';
 
-  // ── Prompt + sensory inputs phase ──
   return (
-    <div className="flex flex-col gap-5 py-4">
-      <div className="text-center mb-1">
-        <p className="text-xs font-label uppercase tracking-[0.15em] text-on-surface-variant/50 mb-1">EFT Visualization</p>
-        <h3 className="font-headline font-bold text-xl text-on-surface">{pkg.label}</h3>
+    <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} className="flex flex-col gap-5 py-4">
+      <div className="text-center">
+        <p className="text-xs font-label uppercase tracking-[0.15em] text-on-surface-variant/50 mb-1">EFT Practice</p>
+        <h3 className="font-headline font-bold text-xl text-on-surface">{PACKAGES[packageId].label}</h3>
       </div>
 
-      <StepTimer seconds={secondsRemaining} />
+      <p className="text-sm leading-relaxed text-on-surface-variant/75 italic text-center px-2">
+        &ldquo;{config.prompt}&rdquo;
+      </p>
 
-      <p className="text-base leading-relaxed text-on-surface-variant font-light">{pkg.eftPrompt}</p>
+      <div className="flex flex-col gap-4 mt-1">
+        {/* ── Input A (always single-line) ── */}
+        <motion.div initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 }} className="flex flex-col gap-1.5">
+          <label className="text-xs text-on-surface-variant/75 italic pl-3 border-l-2 border-primary/20">
+            {config.labelA}
+          </label>
+          <input
+            ref={inputARef}
+            type="text"
+            autoCapitalize="none"
+            autoCorrect="off"
+            value={eftAnswers[0] ?? ''}
+            onChange={(e) => { onUpdateEft(0, e.target.value); clearError(0); }}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter') {
+                isCarousel ? carouselRef0.current?.focus() : inputBRef.current?.focus();
+              }
+            }}
+            placeholder="Write freely…"
+            className={`w-full bg-surface-container/40 border rounded-lg px-3 py-2 text-sm text-on-surface placeholder:text-on-surface-variant/25 focus:outline-none transition-colors ${
+              errors[0] ? 'border-secondary/50 bg-secondary/5' : 'border-outline-variant/10 focus:border-primary/25'
+            }`}
+          />
+          {errors[0] && (
+            <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="text-xs text-secondary/80 pl-3">
+              What&rsquo;s there instead?
+            </motion.p>
+          )}
+        </motion.div>
 
-      <div className="flex flex-col gap-3 mt-1">
-        {pkg.eftSensory.map((q, i) => (
-          <motion.div
-            key={i}
-            initial={{ opacity: 0, y: 8 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.4 + i * 0.5 }}
-            className="flex flex-col gap-1.5"
-          >
-            <label className="text-xs text-on-surface-variant/50 italic pl-4 border-l-2 border-primary/15">{q}</label>
+        {/* ── Input B — two-singles variant ── */}
+        {!isCarousel && (
+          <motion.div initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }} className="flex flex-col gap-1.5">
+            <label className="text-xs text-on-surface-variant/75 italic pl-3 border-l-2 border-primary/20">
+              {config.labelB}
+            </label>
             <input
+              ref={inputBRef}
               type="text"
-              value={sensoryAnswers[i]}
-              onChange={(e) => onUpdateSensory(i, e.target.value)}
-              placeholder="Describe what you sense..."
-              className="w-full bg-surface-container/40 border border-outline-variant/10 rounded-lg px-3 py-2 text-sm text-on-surface placeholder:text-on-surface-variant/20 focus:outline-none focus:border-primary/25 transition-colors"
+              autoCapitalize="none"
+              autoCorrect="off"
+              value={eftAnswers[1] ?? ''}
+              onChange={(e) => { onUpdateEft(1, e.target.value); clearError(1); }}
+              onKeyDown={(e) => { if (e.key === 'Enter') handleSubmit(); }}
+              placeholder="Write freely…"
+              className={`w-full bg-surface-container/40 border rounded-lg px-3 py-2 text-sm text-on-surface placeholder:text-on-surface-variant/25 focus:outline-none transition-colors ${
+                errors[1] ? 'border-secondary/50 bg-secondary/5' : 'border-outline-variant/10 focus:border-primary/25'
+              }`}
             />
+            {errors[1] && (
+              <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="text-xs text-secondary/80 pl-3">
+                What&rsquo;s there instead?
+              </motion.p>
+            )}
           </motion.div>
-        ))}
+        )}
+
+        {/* ── Carousel — single-plus-carousel variant ── */}
+        {isCarousel && (
+          <motion.div initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.2 }} className="flex flex-col gap-2">
+            <label className="text-xs text-on-surface-variant/75 italic pl-3 border-l-2 border-primary/20">
+              {config.labelB}
+            </label>
+
+            {/* Progress dots */}
+            <div className="flex gap-1.5 px-1">
+              {[0, 1, 2].map((i) => (
+                <button
+                  key={i}
+                  onClick={() => setCarouselIndex(i)}
+                  className={`flex-1 h-0.5 rounded-full transition-all duration-300 ${
+                    i === carouselIndex ? 'bg-primary' : i < carouselIndex ? 'bg-primary/40' : 'bg-surface-variant'
+                  }`}
+                />
+              ))}
+            </div>
+
+            {/* Sliding input */}
+            <div className="overflow-hidden">
+              <AnimatePresence mode="wait">
+                <motion.div
+                  key={carouselIndex}
+                  initial={{ x: 24, opacity: 0 }}
+                  animate={{ x: 0, opacity: 1 }}
+                  exit={{ x: -24, opacity: 0 }}
+                  transition={{ duration: 0.2 }}
+                  className="flex flex-col gap-1.5"
+                >
+                  <p className="text-[10px] text-on-surface-variant/40 uppercase tracking-wider pl-1">
+                    {carouselIndex + 1} of 3
+                  </p>
+                  <input
+                    ref={carouselRefs[carouselIndex]}
+                    type="text"
+                    autoCapitalize="none"
+                    autoCorrect="off"
+                    value={eftAnswers[carouselIndex + 1] ?? ''}
+                    onChange={(e) => { onUpdateEft(carouselIndex + 1, e.target.value); clearError(carouselIndex + 1); }}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter') {
+                        if (carouselIndex < 2) setCarouselIndex((c) => c + 1);
+                        else handleSubmit();
+                      }
+                    }}
+                    placeholder={['First…', 'Second…', 'Third…'][carouselIndex]}
+                    className={`w-full bg-surface-container/40 border rounded-lg px-3 py-2 text-sm text-on-surface placeholder:text-on-surface-variant/25 focus:outline-none transition-colors ${
+                      errors[carouselIndex + 1] ? 'border-secondary/50 bg-secondary/5' : 'border-outline-variant/10 focus:border-primary/25'
+                    }`}
+                  />
+                  {errors[carouselIndex + 1] && (
+                    <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="text-xs text-secondary/80 pl-3">
+                      What&rsquo;s there instead?
+                    </motion.p>
+                  )}
+                </motion.div>
+              </AnimatePresence>
+            </div>
+
+            {/* Nav arrows */}
+            <div className="flex justify-between mt-0.5">
+              <button
+                onClick={() => setCarouselIndex((c) => Math.max(0, c - 1))}
+                disabled={carouselIndex === 0}
+                className="text-on-surface-variant/30 hover:text-on-surface-variant/60 disabled:opacity-0 transition-all p-1"
+              >
+                <span className="material-symbols-outlined text-base">arrow_back_ios</span>
+              </button>
+              <button
+                onClick={() => setCarouselIndex((c) => Math.min(2, c + 1))}
+                disabled={carouselIndex === 2}
+                className="text-on-surface-variant/30 hover:text-on-surface-variant/60 disabled:opacity-0 transition-all p-1"
+              >
+                <span className="material-symbols-outlined text-base">arrow_forward_ios</span>
+              </button>
+            </div>
+          </motion.div>
+        )}
       </div>
-    </div>
+
+      <motion.button
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ delay: 0.4 }}
+        onClick={handleSubmit}
+        className="mt-2 self-center px-8 py-2.5 bg-gradient-to-r from-primary to-tertiary text-on-primary-fixed font-bold rounded-xl text-sm shadow-[0_4px_20px_rgba(205,197,240,0.12)] hover:shadow-[0_4px_30px_rgba(205,197,240,0.18)] transition-all duration-500 active:scale-95"
+      >
+        Hear Your Narrative
+      </motion.button>
+    </motion.div>
   );
 }
 
@@ -1030,7 +1259,7 @@ function JournalStep({
     <div className="flex flex-col gap-6 py-4">
       <div className="text-center mb-2">
         <h3 className="font-headline font-bold text-xl text-on-surface">Micro-Journal</h3>
-        <p className="text-on-surface-variant/50 text-sm mt-1">Brief reflections — no pressure</p>
+        <p className="text-on-surface-variant/75 text-sm mt-1">Brief reflections — no pressure</p>
       </div>
 
       <StepTimer seconds={secondsRemaining} />
@@ -1043,9 +1272,11 @@ function JournalStep({
           transition={{ delay: i * 0.15 }}
           className="flex flex-col gap-2"
         >
-          <label className="text-sm text-on-surface-variant/60 font-medium">{q.label}</label>
+          <label className="text-sm text-on-surface-variant/75 font-medium">{q.label}</label>
           <input
             type="text"
+            autoCapitalize="none"
+            autoCorrect="off"
             value={journal[q.key]}
             onChange={(e) => onUpdate(q.key, e.target.value)}
             placeholder={i === 0 ? 'One word...' : 'Write freely...'}
