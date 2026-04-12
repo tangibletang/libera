@@ -86,18 +86,7 @@ const slides: SlideProps[] = [
       },
     ],
   },
-  // 6 — Digital Wellness
-  {
-    type: 'cards',
-    heading: ['Digital ', { text: 'Wellness Filters', accent: 'pink' }],
-    subtitle: 'Reduce digital dopamine triggers with intention-based phone settings.',
-    cards: [
-      { icon: 'contrast', title: 'Black & White Mode', body: 'Strips color from your device to remove visual dopamine rewards and reduce screen addiction.' },
-      { icon: 'speed', title: 'Half-Speed Scrolling', body: 'Introduces friction to infinite feeds, making you conscious of consumption patterns.' },
-      { icon: 'notifications_off', title: 'Restrict Notifications', body: 'Only critical alerts from priority contacts reach you. Everything else waits.' },
-    ],
-  },
-  // 7 — Dual Modes
+  // 6 — Dual Modes
   {
     type: 'two-col',
     heading: ['Two Ways to ', { text: 'Practice', accent: 'purple' }],
@@ -105,30 +94,30 @@ const slides: SlideProps[] = [
       accent: 'purple',
       title: 'Path Mode',
       body: 'A structured 30-level progression across 10 weeks. Visual tree navigation guides you through increasingly deeper sessions.',
-      bullets: ['30 levels, 3 packages per level', 'Progressive difficulty', 'Streak-based unlocking', 'Visual progress tree'],
+      bullets: ['30 levels cycling through 3 packages', 'Sequential unlocking', 'Visual tree navigation', 'Week-by-week progression'],
     },
     right: {
       accent: 'pink',
       title: 'Open Mode',
       body: 'Free-access exercise library. Pick any modality and dive straight in. No gates, no progression — just practice.',
-      bullets: ['EFT — 5 min sessions', 'Meditation — 12 min guided', 'Reflection — 8 min journaling', 'Breathwork — 3 min regulation'],
+      bullets: ['5 breathwork patterns', '4 guided meditations', '4 EFT scenarios', 'Habit Breaker widget'],
     },
   },
   // 8 — Insights
   {
     type: 'stats',
     heading: [{ text: 'Insights Dashboard', accent: 'gradient' }],
-    subtitle: 'Track your growth with biometric integrations and mood analytics.',
+    subtitle: 'Track your growth with mood analytics, vividness scoring, and session history.',
     stats: [
-      { value: '72ms', label: 'HRV Trend', accent: 'purple' },
-      { value: '8.2', label: 'Sleep Quality', accent: 'pink' },
-      { value: '85%', label: 'Willpower', accent: 'amber' },
-      { value: '14', label: 'Day Streak', accent: 'purple' },
+      { value: '8', label: 'Sessions', accent: 'purple' },
+      { value: '14', label: 'Day Streak', accent: 'pink' },
+      { value: '87%', label: 'Vividness', accent: 'amber' },
+      { value: '5', label: 'Mood Trend', accent: 'purple' },
     ],
     tags: [
-      { label: 'Apple Health', color: 'purple' },
-      { label: 'Strava', color: 'pink' },
-      { label: 'Google Fit', color: 'amber' },
+      { label: 'Emoji Check-ins', color: 'purple' },
+      { label: 'Session Timeline', color: 'pink' },
+      { label: 'Package Filters', color: 'amber' },
     ],
   },
   // 9 — Tech Stack
@@ -139,11 +128,11 @@ const slides: SlideProps[] = [
       { label: 'Next.js 16  •  React 19  •  TypeScript  •  Tailwind CSS 4', level: 1 },
       { label: 'Framer Motion  •  Glassmorphism UI  •  Material Icons', level: 2 },
       { label: 'Supabase (PostgreSQL + Auth + RLS)  •  Server Actions', level: 3 },
-      { label: 'Flutter (iOS + Android)  •  Vercel Deployment', level: 4 },
+      { label: 'Web Audio API (synthesized ambient audio)  •  Vercel Deployment', level: 4 },
     ],
     cards: [
       { title: 'Web', body: 'Server Components by default, client interactivity where needed. App Router with streaming and Suspense boundaries.' },
-      { title: 'Mobile', body: 'Flutter cross-platform app sharing the same Supabase backend. Native feel on both iOS and Android.' },
+      { title: 'Audio', body: 'Procedurally generated ambient audio — rain, white noise, cello drone, singing bowl — all synthesized in-browser with the Web Audio API.' },
     ],
   },
   // 10 — Architecture
@@ -151,10 +140,10 @@ const slides: SlideProps[] = [
     type: 'arch',
     heading: ['System ', { text: 'Architecture', accent: 'pink' }],
     quadrants: [
-      { title: 'Frontend Layer', bullets: ['App Router with Server & Client Components', 'ModeProvider context (Sanctuary / Path / Open)', 'Responsive: sidebar (desktop), bottom nav (mobile)', 'Framer Motion animations'] },
-      { title: 'Data Layer', bullets: ['Supabase PostgreSQL with Row-Level Security', 'Users, Streaks, Biometrics, Exercises tables', 'Server Actions for mutations', 'Real-time subscription ready'] },
-      { title: 'Session Engine', bullets: ['30 levels x 3 packages = 90 unique sessions', 'Each session: 5 timed, guided steps', 'Mood tracking before & after', 'Dynamic content per level'] },
-      { title: 'Integrations', bullets: ['Apple Health (HRV, sleep, activity)', 'Strava (exercise data)', 'Google Fit (cross-platform biometrics)', 'Vercel (CI/CD, edge delivery)'] },
+      { icon: 'devices', title: 'Frontend Layer', accent: 'purple', bullets: ['App Router · Server & Client Components', 'Sanctuary / Library mode toggle', 'Responsive: sidebar ↔ bottom nav', 'Framer Motion transitions'] },
+      { icon: 'play_circle', title: 'Session Engine', accent: 'gradient', bullets: ['30 levels × 3 packages = 90 sessions', '5 timed steps per session', 'Emoji mood tracking (0–100)', 'Dynamic content per package'] },
+      { icon: 'auto_awesome', title: 'Smart Features', accent: 'pink', bullets: ['Negativity screening on EFT inputs', 'Synthesized ambient audio (Web Audio)', 'TTS narration for guided sessions', 'Habit Breaker craving-interrupt'] },
+      { icon: 'database', title: 'Data Layer', accent: 'amber', bullets: ['Supabase PostgreSQL + RLS', 'Session store via React Context', 'Server Actions for mutations', 'Vividness scoring per package'] },
     ],
   },
   // 11 — Quote
@@ -171,7 +160,7 @@ const slides: SlideProps[] = [
     heading: 'Thank You',
     subtitle: 'Libera — Find the freedom to shape your life.',
     tags: [
-      { label: 'Web + Mobile', color: 'purple' },
+      { label: 'Responsive Web', color: 'purple' },
       { label: 'Evidence-Based', color: 'pink' },
       { label: '5-Minute Sessions', color: 'amber' },
     ],
@@ -193,7 +182,7 @@ interface PackageDef { icon: string; title: string; accent: Accent; body: string
 interface StatDef { value: string; label: string; accent: Accent }
 interface LayerDef { label: string; level: number }
 interface ColDef { accent: Accent; title: string; body: string; bullets: string[] }
-interface QuadDef { title: string; bullets: string[] }
+interface QuadDef { icon: string; title: string; accent: Accent; bullets: string[] }
 
 type SlideProps =
   | { type: 'title'; badge?: string; heading: string; subtitle: string; tags?: TagDef[]; footer?: string }
@@ -410,28 +399,53 @@ function SlideContent({ data }: { data: SlideProps }) {
         </div>
       );
 
-    case 'arch':
+    case 'arch': {
+      const borderAccent: Record<Accent, string> = {
+        purple: 'border-l-violet-400',
+        pink: 'border-l-pink-400',
+        amber: 'border-l-amber-400',
+        gradient: 'border-l-violet-400',
+      };
+      const dotAccent: Record<Accent, string> = {
+        purple: 'bg-violet-400',
+        pink: 'bg-pink-400',
+        amber: 'bg-amber-400',
+        gradient: 'bg-gradient-to-r from-violet-400 to-pink-400',
+      };
       return (
-        <div className="flex flex-col items-center w-full max-w-[1100px]">
+        <div className="flex flex-col items-center w-full max-w-[900px]">
           <Heading parts={data.heading} />
           <Divider />
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mt-8 w-full">
-            {data.quadrants.map((q) => (
-              <div key={q.title} className="bg-white/[0.03] border border-white/[0.08] rounded-2xl p-6">
-                <h3 className="text-lg font-semibold text-zinc-100 mb-3">{q.title}</h3>
-                <ul className="space-y-2.5">
-                  {q.bullets.map((b) => (
-                    <li key={b} className="flex items-start gap-2.5 text-[0.95rem] text-zinc-400">
-                      <span className="mt-2 w-2 h-2 rounded-full bg-violet-400 shrink-0" />
-                      {b}
-                    </li>
-                  ))}
-                </ul>
+          <div className="flex flex-col gap-0 mt-8 w-full relative">
+            {/* Vertical connector line */}
+            <div className="absolute left-7 top-6 bottom-6 w-px bg-gradient-to-b from-violet-400/40 via-pink-400/40 to-amber-400/40 hidden md:block" />
+            {data.quadrants.map((q, i) => (
+              <div key={q.title} className="relative flex items-stretch gap-0">
+                {/* Connector node */}
+                <div className="hidden md:flex flex-col items-center w-14 shrink-0 relative z-10">
+                  <div className={`w-3.5 h-3.5 rounded-full ${dotAccent[q.accent]} mt-6 ring-4 ring-[#0a0a0f]`} />
+                </div>
+                {/* Layer card */}
+                <div className={`flex-1 bg-white/[0.03] border border-white/[0.08] ${borderAccent[q.accent]} border-l-[3px] rounded-xl p-5 ${i < data.quadrants.length - 1 ? 'mb-3' : ''}`}>
+                  <div className="flex items-center gap-3 mb-3">
+                    <Icon name={q.icon} className={`text-2xl ${accentClass[q.accent]}`} />
+                    <h3 className={`text-lg font-semibold ${accentClass[q.accent]}`}>{q.title}</h3>
+                  </div>
+                  <div className="flex flex-wrap gap-x-5 gap-y-1.5">
+                    {q.bullets.map((b) => (
+                      <span key={b} className="text-[0.9rem] text-zinc-400 flex items-center gap-2">
+                        <span className={`w-1.5 h-1.5 rounded-full ${dotAccent[q.accent]} shrink-0`} />
+                        {b}
+                      </span>
+                    ))}
+                  </div>
+                </div>
               </div>
             ))}
           </div>
         </div>
       );
+    }
 
     case 'quote':
       return (
