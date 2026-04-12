@@ -16,6 +16,14 @@ function getMoodLabel(v: number) {
   return 'Great';
 }
 
+function getMoodEmoji(v: number) {
+  if (v < 15) return '😢';
+  if (v < 35) return '😟';
+  if (v < 55) return '😐';
+  if (v < 75) return '🙂';
+  return '😄';
+}
+
 function formatDate(iso: string) {
   return new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
 }
@@ -55,7 +63,7 @@ function SessionCard({
   const config = EFT_CONFIGS[session.packageId];
   const pkg = PACKAGES[session.packageId];
   const narrative = config.buildNarrative(session.eftAnswers);
-  const [firstParagraph, ...rest] = narrative.split('\n\n');
+  const [firstParagraph] = narrative.split('\n\n');
 
   const opacity = 0.18 + vividness * 0.82;
   const blur = (1 - vividness) * 1.8;
@@ -225,6 +233,7 @@ export default function InsightsPage() {
   const { sessions } = useSessionStore();
   const [filter, setFilter] = useState<Filter>('all');
   const [expandedId, setExpandedId] = useState<string | null>(null);
+  const todayIso = useMemo(() => new Date().toISOString().slice(0, 10), []);
 
   // Compute vividness: position within each package's chronological sessions
   const vividnessMap = useMemo(() => {
@@ -259,18 +268,39 @@ export default function InsightsPage() {
       .reverse();
     let count = 0;
     for (let i = 0; i < dates.length; i++) {
-      const expected = new Date(Date.now() - i * 86_400_000).toISOString().slice(0, 10);
+      const expected = new Date(new Date(todayIso).getTime() - i * 86_400_000)
+        .toISOString()
+        .slice(0, 10);
       if (dates[i] === expected) count++;
       else break;
     }
     return count;
-  }, [sessions]);
+  }, [sessions, todayIso]);
 
   // Overall average vividness (for the header glow)
   const avgVividness =
     sessions.length === 0
       ? 0
       : [...vividnessMap.values()].reduce((a, v) => a + v, 0) / vividnessMap.size;
+
+  const emojiBuckets = useMemo(
+    () => [
+      { emoji: '😢', label: 'Very Low', count: sessions.filter((s) => s.mood < 15).length },
+      { emoji: '😟', label: 'Low', count: sessions.filter((s) => s.mood >= 15 && s.mood < 35).length },
+      { emoji: '😐', label: 'Neutral', count: sessions.filter((s) => s.mood >= 35 && s.mood < 55).length },
+      { emoji: '🙂', label: 'Good', count: sessions.filter((s) => s.mood >= 55 && s.mood < 75).length },
+      { emoji: '😄', label: 'Great', count: sessions.filter((s) => s.mood >= 75).length },
+    ],
+    [sessions],
+  );
+
+  const recentEmojiCheckins = useMemo(
+    () =>
+      [...sessions]
+        .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
+        .slice(0, 8),
+    [sessions],
+  );
 
   return (
     <div className="max-w-2xl mx-auto">
@@ -342,6 +372,55 @@ export default function InsightsPage() {
           </button>
         ))}
       </div>
+
+      {/* ── Emoji Check-ins ── */}
+      <section className="glass-panel rounded-xl p-5 mb-10 border border-outline-variant/10">
+        <div className="flex items-center justify-between gap-3 mb-4">
+          <h2 className="font-headline font-bold text-xl text-on-surface">Emoji Check-ins</h2>
+          <p className="text-xs text-on-surface-variant/50 uppercase tracking-wider">
+            Mood slider history
+          </p>
+        </div>
+
+        <div className="grid grid-cols-2 md:grid-cols-5 gap-2 mb-5">
+          {emojiBuckets.map((bucket) => (
+            <div
+              key={bucket.label}
+              className="rounded-lg bg-surface-container p-3 border border-outline-variant/10 text-center"
+            >
+              <p className="text-2xl mb-1">{bucket.emoji}</p>
+              <p className="text-xs text-on-surface-variant/60">{bucket.label}</p>
+              <p className="font-headline text-lg text-on-surface mt-1">{bucket.count}</p>
+            </div>
+          ))}
+        </div>
+
+        {recentEmojiCheckins.length > 0 ? (
+          <div className="space-y-2">
+            {recentEmojiCheckins.map((session) => (
+              <div
+                key={`emoji-${session.id}`}
+                className="rounded-lg px-3 py-2 bg-surface-container-low border border-outline-variant/10 flex items-center justify-between gap-3"
+              >
+                <div className="flex items-center gap-3">
+                  <span className="text-2xl">{getMoodEmoji(session.mood)}</span>
+                  <div>
+                    <p className="text-sm text-on-surface">{getMoodLabel(session.mood)}</p>
+                    <p className="text-[11px] text-on-surface-variant/50">{formatDate(session.date)}</p>
+                  </div>
+                </div>
+                <span className="text-[11px] uppercase tracking-wider text-on-surface-variant/45">
+                  {PACKAGES[session.packageId].label}
+                </span>
+              </div>
+            ))}
+          </div>
+        ) : (
+          <p className="text-sm text-on-surface-variant/50">
+            No emoji check-ins yet. Complete a training to start tracking mood.
+          </p>
+        )}
+      </section>
 
       {/* ── Timeline ── */}
       {visible.length > 0 ? (
