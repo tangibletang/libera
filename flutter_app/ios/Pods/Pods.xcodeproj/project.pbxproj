@@ -19,101 +19,246 @@
 /* End PBXAggregateTarget section */
 
 /* Begin PBXBuildFile section */
-		03482AA5B23075C4AD90987A5470577B /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		0B912DE2EEDA3C72417895E14231CB4E /* FlutterTtsPlugin.h in Headers */ = {isa = PBXBuildFile; fileRef = D50282D755AC63098C16B60A9A80447B /* FlutterTtsPlugin.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0DF83BAD3319D9F1BFDF56557EE94D53 /* LoopingAudioSource.m in Sources */ = {isa = PBXBuildFile; fileRef = 2E1F25273B50EEAE467155E110DDBD15 /* LoopingAudioSource.m */; };
 		14F8DD4CD78B04D048D64E6B0C8F4D0B /* path_provider_foundation-path_provider_foundation_privacy in Resources */ = {isa = PBXBuildFile; fileRef = 3DBD4BADE27F8B91024E4B4B4DD75DB5 /* path_provider_foundation-path_provider_foundation_privacy */; };
-		25A5E9E2D2C19682EC1AF9A8131FE757 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = F2A7826512A9C1DDDC8DABABFB0FBB52 /* PrivacyInfo.xcprivacy */; };
-		2631CEC725AA8C0549E5D2980171E0B0 /* path_provider_foundation-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 46CC4D2219CFE851642960BA500762BE /* path_provider_foundation-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		2F42CA9AD2DB4D0408B9280FD030E6B4 /* Pods-Runner-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = E794494AB90477BA94C681E994ADF341 /* Pods-Runner-dummy.m */; };
-		6BF547B1F02E874C9E42888FAB934D63 /* PathProviderPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A4C642589B5EC283A899E794701A9F7 /* PathProviderPlugin.swift */; };
-		8C1D54C05AD2CFCD4F96C6EAFD3A8F88 /* messages.g.swift in Sources */ = {isa = PBXBuildFile; fileRef = 169CEFEF6B6C5346EC684469770B9F3E /* messages.g.swift */; };
+		1C7C4EBC0FCB04F7BDF0313068BBCE83 /* AudioPlayer.h in Headers */ = {isa = PBXBuildFile; fileRef = 876F9BCAF442C970A6C1046445211440 /* AudioPlayer.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		22C5783F2A201A3242C3CC31E14544F1 /* AudioCategoryOptions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B4E7089B78A15F0DEF8C8F06348F4C2 /* AudioCategoryOptions.swift */; };
+		2631CEC725AA8C0549E5D2980171E0B0 /* path_provider_foundation-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 5B4256435D2CE8C33DBC1FF30C115B26 /* path_provider_foundation-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2C655C3C439C310E6B69E3DA1EEEC840 /* FlutterTtsPlugin.m in Sources */ = {isa = PBXBuildFile; fileRef = 9D48A3F10C2F39281C018A89D01201D3 /* FlutterTtsPlugin.m */; };
+		2E5A828005BAC6DE1B89F91B95DF5A7D /* LoadControl.h in Headers */ = {isa = PBXBuildFile; fileRef = 002ECDDC5B05D9A8E92CB3098ACCF75B /* LoadControl.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3A9BCFD18AFA64726C8767E104DB7084 /* ConcatenatingAudioSource.h in Headers */ = {isa = PBXBuildFile; fileRef = 2AC69309DB78853F017A4DD927B90701 /* ConcatenatingAudioSource.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		48EE716B1D6A621D010D68F55AB381A6 /* IndexedAudioSource.m in Sources */ = {isa = PBXBuildFile; fileRef = DCDFB6A1828E506DBAC5DA4878CAF696 /* IndexedAudioSource.m */; };
+		4B34305AB0B7DF3333E7BF96D0E5FD51 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		4C05CD418D4FB6BDC0E116ED3192944C /* ConcatenatingAudioSource.m in Sources */ = {isa = PBXBuildFile; fileRef = DA49CF5CDEF8BC70616690EAC35AE5C4 /* ConcatenatingAudioSource.m */; };
+		55B8220E337E45F132D5527950EDAD0A /* Pods-Runner-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = E794494AB90477BA94C681E994ADF341 /* Pods-Runner-dummy.m */; };
+		5C6FA06F1CBEA3846D90263899964CE5 /* JustAudioPlugin.m in Sources */ = {isa = PBXBuildFile; fileRef = B5CC6190183E5F625CBC8DCB4B6FC3D3 /* JustAudioPlugin.m */; };
+		5E487F673FC03436DDD7A2C3167E5E8E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = FF96C93D223C69EA83DDDC216C703B28 /* PrivacyInfo.xcprivacy */; };
+		6A3726B2FE4F91DB6984D839ABE2DCB7 /* BetterEventChannel.h in Headers */ = {isa = PBXBuildFile; fileRef = 047AE0657753349447B5820A8A8C8B82 /* BetterEventChannel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6BF547B1F02E874C9E42888FAB934D63 /* PathProviderPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1B74FB50B27FFF743C22BD4F80D3B16 /* PathProviderPlugin.swift */; };
+		7524EB3A24ACC194B991EC111C6AF410 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		76A1F5DFF0343F252F255FA20E5AA3D9 /* audio_session-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 4D6B39A3851D82F2873E95A1FE2B9468 /* audio_session-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		79AFC971AD80EFAB8AFF7625E73164BB /* IndexedPlayerItem.h in Headers */ = {isa = PBXBuildFile; fileRef = 27F13F25929844D64BB09DCEB9E25681 /* IndexedPlayerItem.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7B8EDE425E6C357AADCC5375F71A24C6 /* BetterEventChannel.m in Sources */ = {isa = PBXBuildFile; fileRef = BBF4F011344DD2BF8845CF1EB400A03F /* BetterEventChannel.m */; };
+		8169D2D60EAACB01FE8BD20C5E6C723A /* DarwinAudioSession.h in Headers */ = {isa = PBXBuildFile; fileRef = 0761FDA37ACAF7CCC643FD20166B2D3A /* DarwinAudioSession.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		86F7AB9526FF0AD1B2A0DE0386F7E721 /* UriAudioSource.h in Headers */ = {isa = PBXBuildFile; fileRef = FDBF23DBABCA4E1F196B68B1F09AE282 /* UriAudioSource.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		87A6CA69AAA8850FB1C6AA84F4611835 /* just_audio-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = B638740AC88A0CCDA003AE884A27FFBF /* just_audio-dummy.m */; };
+		89D60AFF56DC0F0E69E9860FB521D6AB /* UriAudioSource.m in Sources */ = {isa = PBXBuildFile; fileRef = A2E681F4FDD013A304F3C201AD79A236 /* UriAudioSource.m */; };
+		8C1D54C05AD2CFCD4F96C6EAFD3A8F88 /* messages.g.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDA3B59F17E9788B31A9B4EE2C681110 /* messages.g.swift */; };
+		8C81CA9C7C23726CE811699B5CF8D01B /* ClippingAudioSource.m in Sources */ = {isa = PBXBuildFile; fileRef = C7769BBA5080A9F6883A6AB370757188 /* ClippingAudioSource.m */; };
+		98FC83CBA7D47FCE1EF6354C330A69CE /* AudioSessionPlugin.m in Sources */ = {isa = PBXBuildFile; fileRef = C7099F0B3C1D7342D89B3D743B852E8A /* AudioSessionPlugin.m */; };
+		9CAA58993B3E58F327EA15BEF580584B /* SwiftFlutterTtsPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3256B50E9F58EF4DD4CDD62BFED6A21 /* SwiftFlutterTtsPlugin.swift */; };
+		9D298016360550BDB51B60B736B65948 /* IndexedPlayerItem.m in Sources */ = {isa = PBXBuildFile; fileRef = 3A20DD9EEB45CB0145DD850FE36BA71A /* IndexedPlayerItem.m */; };
+		9E52DF0A224A5086D8A90F1AA9F9D745 /* AudioCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D8B6344697EBDC23B5AE76B71CE6B66 /* AudioCategory.swift */; };
+		A0346930D3E7C682271A5688BE938AA2 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		A74BBADE00A387E78E34E9831C8F8966 /* LoadControl.m in Sources */ = {isa = PBXBuildFile; fileRef = 82F5E87E909B2670C52B7F7DD2A4AD41 /* LoadControl.m */; };
+		AA8C80FB8CE1CF0E9E32D2571FCE70E0 /* audio_session-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 4E5D4AB3FDBC654288CFCA57EABE6B2F /* audio_session-dummy.m */; };
+		AFDD88DE341F3FFAA91E85C10B32DD42 /* ClippingAudioSource.h in Headers */ = {isa = PBXBuildFile; fileRef = E43010E3C44B0F22CA2D8D4AD5AA14C6 /* ClippingAudioSource.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		B375EA128E6579366091BAA390BBDD34 /* Pods-RunnerTests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 4D3DB54C128E3D88C0C9C7DDEA475ED7 /* Pods-RunnerTests-dummy.m */; };
+		B3C288E05E79BBD1346C9DA46895FE6E /* AudioSessionPlugin.h in Headers */ = {isa = PBXBuildFile; fileRef = 97B18EF4B7BD2AD1572803E8CE950122 /* AudioSessionPlugin.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B4A6098DD5A1345EB24399EB4440BE67 /* IndexedAudioSource.h in Headers */ = {isa = PBXBuildFile; fileRef = 3F3EA287FB160935B74F9699006446FF /* IndexedAudioSource.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B583FD3A2C6F99B66A4C1E9E91E56C2D /* AudioSource.m in Sources */ = {isa = PBXBuildFile; fileRef = 5A8EA080988ED1C46591563B6ACB34A6 /* AudioSource.m */; };
+		BEAEE383F5ED20AEC780AA25E723099D /* JustAudioPlugin.h in Headers */ = {isa = PBXBuildFile; fileRef = DA735D3966C8088F97DF0EFC786FD8A4 /* JustAudioPlugin.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C235561E398E9E752DC8B25897D18C9B /* flutter_tts-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 07895AE8D6AEA7558F5C1D48F8FE9459 /* flutter_tts-dummy.m */; };
+		C85F6A0425C13D1B178899B24FF6CEC9 /* LoopingAudioSource.h in Headers */ = {isa = PBXBuildFile; fileRef = C611C5FCBB4CE1E66822B168D2CAA471 /* LoopingAudioSource.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C9A34EA2A9F49FB4273B865F66ACA6D2 /* Pods-Runner-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 499E3722E8DACDC2AAA6C15AD1796520 /* Pods-Runner-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		CC23E3E2E7370D92804897E837B0B3E8 /* AudioSource.h in Headers */ = {isa = PBXBuildFile; fileRef = AF05C793206FE4BE52B2ED70FBAB9814 /* AudioSource.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		CEBD84922D2CCEF26C272418EC3EB3A6 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
-		E7798C39E72D9BEA2B31DD6A0E00CFEB /* path_provider_foundation-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = DF2ECDC314F8BA8C0D647F09183B97D5 /* path_provider_foundation-dummy.m */; };
+		D8EA1F94E5CC3FC8D95C47133B168023 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		DEE57963AD6B1AA9A8751D3EEF1C7968 /* just_audio-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 894B940D8D6FC874B3282A636387865C /* just_audio-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		DFE537CE2B57499D01D5FA282D897BD3 /* DarwinAudioSession.m in Sources */ = {isa = PBXBuildFile; fileRef = E6F4BE8038D3CA9FCB6A8DE1349DE68B /* DarwinAudioSession.m */; };
+		E5B25C37E5D09AC38CCF1C455089EE39 /* AudioModes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0443924B38D3A49FF500E9323E57E098 /* AudioModes.swift */; };
+		E7798C39E72D9BEA2B31DD6A0E00CFEB /* path_provider_foundation-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = D4EE9CBF9C309C67FF5D59CC47DEAC10 /* path_provider_foundation-dummy.m */; };
 		E8B800C8DB1A0A612E05CE6661CCA6A9 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
 		EB2DC96CDCF638AB89007D2DB0F3119A /* Pods-RunnerTests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 9E9B12BCE5540D02A80250C3EC16D399 /* Pods-RunnerTests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		ED52F8A4D96447909CE8978C5AD95A41 /* Pods-Runner-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 499E3722E8DACDC2AAA6C15AD1796520 /* Pods-Runner-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F9BC7954697C984EEF42FD5BEB5F2823 /* AudioPlayer.m in Sources */ = {isa = PBXBuildFile; fileRef = 0508DA7BB51CD7AF81CFFCA793D61E5C /* AudioPlayer.m */; };
+		FF640F28D113825DCBA00454C94CFE82 /* flutter_tts-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = E47314D46941D35DE4E57D9485B9E017 /* flutter_tts-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		0A6A887606ED3FD494FF78E065ED61DB /* PBXContainerItemProxy */ = {
+		1E43E6A56F033E0225FE80A045E4CE66 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 69142951CCBE6CE9314A7175AF8EA0C0;
+			remoteInfo = just_audio;
+		};
+		2C70973FF90B9C63F7C29185F25B0981 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 1EFDDC32A34D56D411E640A81DCD9E73;
 			remoteInfo = Flutter;
 		};
-		10290951591273D755AD0CC4BDB914C1 /* PBXContainerItemProxy */ = {
+		6EE37A51881F9932164FAD19D3C7C82F /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 56F581DDCB0A032454E604885E17AE3C;
-			remoteInfo = path_provider_foundation;
+			remoteGlobalIDString = A5C0B44D7549B0967C4D47E461A50853;
+			remoteInfo = flutter_tts;
 		};
-		316C51BFA9B6ADF52C0846EE069A7E03 /* PBXContainerItemProxy */ = {
+		B4A0C44DD79E67AC9F0067C0E9F874DA /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 8B74B458B450D74B75744B87BD747314;
 			remoteInfo = "Pods-Runner";
 		};
-		35FA220553BC79B687E9E199B2A8CEA7 /* PBXContainerItemProxy */ = {
+		B606E1079F670107254434794CA8DBD4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 56F581DDCB0A032454E604885E17AE3C;
+			remoteInfo = path_provider_foundation;
+		};
+		C0BE23FD32AF9C095B40909E713501AD /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 1EFDDC32A34D56D411E640A81DCD9E73;
 			remoteInfo = Flutter;
 		};
-		B69F9BDCDB01ABEF9C68075DBDD377BC /* PBXContainerItemProxy */ = {
+		CD4763103708B30AF5BD7DB57EC163D5 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = CACE6618E7996464E38687E13F67D945;
 			remoteInfo = "path_provider_foundation-path_provider_foundation_privacy";
 		};
+		CD6DFC90C3129EBA472F08C3A8E52FE4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4997056CD44885977FDDA89231FB552C;
+			remoteInfo = audio_session;
+		};
+		D50FDB3C7779C90786C920EFC84564A6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1EFDDC32A34D56D411E640A81DCD9E73;
+			remoteInfo = Flutter;
+		};
+		E026E37736CC372E023DB8A10A22E52A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1EFDDC32A34D56D411E640A81DCD9E73;
+			remoteInfo = Flutter;
+		};
+		FE904E5BBB3AC20E72A1BD7A16A51A37 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1EFDDC32A34D56D411E640A81DCD9E73;
+			remoteInfo = Flutter;
+		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		002ECDDC5B05D9A8E92CB3098ACCF75B /* LoadControl.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LoadControl.h; path = "../../../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/include/just_audio/LoadControl.h"; sourceTree = "<group>"; };
 		03E8AD2E8B75443E12D3D3BD12A9900E /* Pods-RunnerTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-RunnerTests.debug.xcconfig"; sourceTree = "<group>"; };
+		0443924B38D3A49FF500E9323E57E098 /* AudioModes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AudioModes.swift; path = "../../../../../../../../../../.pub-cache/hosted/pub.dev/flutter_tts-4.2.5/ios/Classes/AudioModes.swift"; sourceTree = "<group>"; };
+		047AE0657753349447B5820A8A8C8B82 /* BetterEventChannel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BetterEventChannel.h; path = "../../../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/include/just_audio/BetterEventChannel.h"; sourceTree = "<group>"; };
+		0508DA7BB51CD7AF81CFFCA793D61E5C /* AudioPlayer.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AudioPlayer.m; path = "../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/AudioPlayer.m"; sourceTree = "<group>"; };
+		0761FDA37ACAF7CCC643FD20166B2D3A /* DarwinAudioSession.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = DarwinAudioSession.h; path = "../../../../../../../../../../../../../../.pub-cache/hosted/pub.dev/audio_session-0.1.25/ios/audio_session/Sources/audio_session/include/audio_session/DarwinAudioSession.h"; sourceTree = "<group>"; };
+		07895AE8D6AEA7558F5C1D48F8FE9459 /* flutter_tts-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "flutter_tts-dummy.m"; sourceTree = "<group>"; };
+		08BAB1505D1C0E25E0400B53CECF665F /* flutter_tts-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "flutter_tts-prefix.pch"; sourceTree = "<group>"; };
 		0AFB643DA4919253F749E2836A5AAFDC /* Pods-Runner-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-Runner-Info.plist"; sourceTree = "<group>"; };
+		0B010135B3ABC684872B536CF048F335 /* path_provider_foundation.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = path_provider_foundation.modulemap; sourceTree = "<group>"; };
 		11AA7018F95317D959D9D2E76CBB2377 /* Pods-RunnerTests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-RunnerTests-acknowledgements.markdown"; sourceTree = "<group>"; };
-		169CEFEF6B6C5346EC684469770B9F3E /* messages.g.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = messages.g.swift; path = "../../../../../../../../../../../../.pub-cache/hosted/pub.dev/path_provider_foundation-2.5.1/darwin/path_provider_foundation/Sources/path_provider_foundation/messages.g.swift"; sourceTree = "<group>"; };
 		1B136F41D5B5FAE96EA576E768A5771D /* Pods-Runner-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-Runner-acknowledgements.plist"; sourceTree = "<group>"; };
-		2A4C642589B5EC283A899E794701A9F7 /* PathProviderPlugin.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PathProviderPlugin.swift; path = "../../../../../../../../../../../../.pub-cache/hosted/pub.dev/path_provider_foundation-2.5.1/darwin/path_provider_foundation/Sources/path_provider_foundation/PathProviderPlugin.swift"; sourceTree = "<group>"; };
+		1EDA0E26C8E71CD003C3B65C2E00B808 /* just_audio */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = just_audio; path = just_audio.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		23DD7275F4A05FD7F518C83A7786653E /* Flutter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Flutter.debug.xcconfig; sourceTree = "<group>"; };
+		269655E75EFF6F325E31C1C8910680F2 /* Flutter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Flutter.release.xcconfig; sourceTree = "<group>"; };
+		27F13F25929844D64BB09DCEB9E25681 /* IndexedPlayerItem.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = IndexedPlayerItem.h; path = "../../../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/include/just_audio/IndexedPlayerItem.h"; sourceTree = "<group>"; };
+		2AC69309DB78853F017A4DD927B90701 /* ConcatenatingAudioSource.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ConcatenatingAudioSource.h; path = "../../../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/include/just_audio/ConcatenatingAudioSource.h"; sourceTree = "<group>"; };
+		2E1F25273B50EEAE467155E110DDBD15 /* LoopingAudioSource.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LoopingAudioSource.m; path = "../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/LoopingAudioSource.m"; sourceTree = "<group>"; };
+		37D83BCE6115BA07EC46A6FA695926D1 /* just_audio.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = just_audio.modulemap; sourceTree = "<group>"; };
 		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		3A20DD9EEB45CB0145DD850FE36BA71A /* IndexedPlayerItem.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = IndexedPlayerItem.m; path = "../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/IndexedPlayerItem.m"; sourceTree = "<group>"; };
+		3C87BA0B543E6EC7A8F1E7DBD18F3FAA /* audio_session-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "audio_session-prefix.pch"; sourceTree = "<group>"; };
+		3D12E1D67FC1060E4D9A6D7F22FF6843 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; name = LICENSE; path = "../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/LICENSE"; sourceTree = "<group>"; };
 		3DBD4BADE27F8B91024E4B4B4DD75DB5 /* path_provider_foundation-path_provider_foundation_privacy */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "path_provider_foundation-path_provider_foundation_privacy"; path = path_provider_foundation_privacy.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
-		3F561ECC7DFBF6ADDC4FFC3E429C8DA8 /* ResourceBundle-path_provider_foundation_privacy-path_provider_foundation-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-path_provider_foundation_privacy-path_provider_foundation-Info.plist"; sourceTree = "<group>"; };
-		455D20099A1A8BA2CB49BB58C670280C /* path_provider_foundation.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = path_provider_foundation.release.xcconfig; sourceTree = "<group>"; };
-		46CC4D2219CFE851642960BA500762BE /* path_provider_foundation-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "path_provider_foundation-umbrella.h"; sourceTree = "<group>"; };
+		3F3EA287FB160935B74F9699006446FF /* IndexedAudioSource.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = IndexedAudioSource.h; path = "../../../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/include/just_audio/IndexedAudioSource.h"; sourceTree = "<group>"; };
+		49621C15A574A5F449CBDFED5911E9FC /* just_audio-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "just_audio-Info.plist"; sourceTree = "<group>"; };
 		499E3722E8DACDC2AAA6C15AD1796520 /* Pods-Runner-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-Runner-umbrella.h"; sourceTree = "<group>"; };
 		4D3DB54C128E3D88C0C9C7DDEA475ED7 /* Pods-RunnerTests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-RunnerTests-dummy.m"; sourceTree = "<group>"; };
-		5CDA7DB16B84942103283FD05C9D6E93 /* path_provider_foundation.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = path_provider_foundation.debug.xcconfig; sourceTree = "<group>"; };
-		60A0F42E8CB509122803BAD2399E7B8B /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; name = LICENSE; path = "../../../../../../../../../.pub-cache/hosted/pub.dev/path_provider_foundation-2.5.1/LICENSE"; sourceTree = "<group>"; };
+		4D6B39A3851D82F2873E95A1FE2B9468 /* audio_session-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "audio_session-umbrella.h"; sourceTree = "<group>"; };
+		4E5D4AB3FDBC654288CFCA57EABE6B2F /* audio_session-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "audio_session-dummy.m"; sourceTree = "<group>"; };
+		5901F809B58DE9E7039DF0753AE15256 /* just_audio.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = just_audio.release.xcconfig; sourceTree = "<group>"; };
+		5A8EA080988ED1C46591563B6ACB34A6 /* AudioSource.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AudioSource.m; path = "../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/AudioSource.m"; sourceTree = "<group>"; };
+		5B4256435D2CE8C33DBC1FF30C115B26 /* path_provider_foundation-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "path_provider_foundation-umbrella.h"; sourceTree = "<group>"; };
+		5F438E618CC409C5B4AE41752136CAC1 /* path_provider_foundation-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "path_provider_foundation-prefix.pch"; sourceTree = "<group>"; };
 		669E8F25E1897672BDB80B7EB784DA24 /* Pods-Runner */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-Runner"; path = Pods_Runner.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		6710BC421705D498E4CF86A7F40BA1B5 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; name = LICENSE; path = "../../../../../../../../../.pub-cache/hosted/pub.dev/flutter_tts-4.2.5/LICENSE"; sourceTree = "<group>"; };
+		67C8151FC33F46BC26FB361D7E37785A /* audio_session.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = audio_session.debug.xcconfig; sourceTree = "<group>"; };
+		6801EBA8646BE152B82C1C0D71AC5E69 /* just_audio-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "just_audio-prefix.pch"; sourceTree = "<group>"; };
+		6840F0767E0A73A1CD3F2B1D39359220 /* just_audio.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = just_audio.debug.xcconfig; sourceTree = "<group>"; };
+		694272E17EC59F1EE9C583887AF60A79 /* audio_session.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = audio_session.release.xcconfig; sourceTree = "<group>"; };
 		6C3345B1B3CAEDF5B03B1F731FDC492E /* Pods-RunnerTests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-RunnerTests"; path = Pods_RunnerTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		710CFFC8E812C33AC28EC895432FE434 /* flutter_tts.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = flutter_tts.debug.xcconfig; sourceTree = "<group>"; };
+		7222DE2C93DA4BDC40E978B70BA083B1 /* audio_session-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "audio_session-Info.plist"; sourceTree = "<group>"; };
 		728A5ED1DD60BAC8C8F382A87B976F84 /* Pods-Runner.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Runner.debug.xcconfig"; sourceTree = "<group>"; };
 		773BFCE41424EB8EBB72EF3F6A5FB719 /* Pods-Runner-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-Runner-frameworks.sh"; sourceTree = "<group>"; };
 		79F83F4D505FA40C1CD18A8029181D59 /* Pods-RunnerTests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-RunnerTests-acknowledgements.plist"; sourceTree = "<group>"; };
-		7B32AF5FF80CD0DE881A62F24F4604EA /* path_provider_foundation-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "path_provider_foundation-prefix.pch"; sourceTree = "<group>"; };
-		88B1190E2BA1BE36FFF70C3C184ABB32 /* Flutter.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = Flutter.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
-		8A4989A91D4E93B8AA1DEC9C4CB1BEB3 /* path_provider_foundation.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = path_provider_foundation.podspec; path = "../../../../../../../../../.pub-cache/hosted/pub.dev/path_provider_foundation-2.5.1/darwin/path_provider_foundation.podspec"; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		7FC85F281A0CCDEDE71D6536E2F380D5 /* flutter_tts.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = flutter_tts.podspec; path = "../../../../../../../../../.pub-cache/hosted/pub.dev/flutter_tts-4.2.5/ios/flutter_tts.podspec"; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		82B0D334C60E35AE53E6342DEC5FA352 /* Flutter.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = Flutter.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		82F5E87E909B2670C52B7F7DD2A4AD41 /* LoadControl.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = LoadControl.m; path = "../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/LoadControl.m"; sourceTree = "<group>"; };
+		876F9BCAF442C970A6C1046445211440 /* AudioPlayer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AudioPlayer.h; path = "../../../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/include/just_audio/AudioPlayer.h"; sourceTree = "<group>"; };
+		894B940D8D6FC874B3282A636387865C /* just_audio-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "just_audio-umbrella.h"; sourceTree = "<group>"; };
+		8B4E7089B78A15F0DEF8C8F06348F4C2 /* AudioCategoryOptions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AudioCategoryOptions.swift; path = "../../../../../../../../../../.pub-cache/hosted/pub.dev/flutter_tts-4.2.5/ios/Classes/AudioCategoryOptions.swift"; sourceTree = "<group>"; };
+		97B18EF4B7BD2AD1572803E8CE950122 /* AudioSessionPlugin.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AudioSessionPlugin.h; path = "../../../../../../../../../../../../../../.pub-cache/hosted/pub.dev/audio_session-0.1.25/ios/audio_session/Sources/audio_session/include/audio_session/AudioSessionPlugin.h"; sourceTree = "<group>"; };
+		9D48A3F10C2F39281C018A89D01201D3 /* FlutterTtsPlugin.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FlutterTtsPlugin.m; path = "../../../../../../../../../../.pub-cache/hosted/pub.dev/flutter_tts-4.2.5/ios/Classes/FlutterTtsPlugin.m"; sourceTree = "<group>"; };
+		9D8B6344697EBDC23B5AE76B71CE6B66 /* AudioCategory.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AudioCategory.swift; path = "../../../../../../../../../../.pub-cache/hosted/pub.dev/flutter_tts-4.2.5/ios/Classes/AudioCategory.swift"; sourceTree = "<group>"; };
 		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		9E9B12BCE5540D02A80250C3EC16D399 /* Pods-RunnerTests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-RunnerTests-umbrella.h"; sourceTree = "<group>"; };
-		A6BE7892B260D891DF6066612190D39C /* Flutter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Flutter.release.xcconfig; sourceTree = "<group>"; };
+		A2E681F4FDD013A304F3C201AD79A236 /* UriAudioSource.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = UriAudioSource.m; path = "../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/UriAudioSource.m"; sourceTree = "<group>"; };
+		AA401EDB733C4C21690F394BEFF1E07C /* path_provider_foundation-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "path_provider_foundation-Info.plist"; sourceTree = "<group>"; };
+		AA86E3891CAE76E93F19582B386D7B80 /* flutter_tts.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = flutter_tts.modulemap; sourceTree = "<group>"; };
 		AC8FE152530FBDCE460186B326C1A8FB /* Pods-RunnerTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-RunnerTests.release.xcconfig"; sourceTree = "<group>"; };
 		AE157A33FEF959A214796BFF348717F6 /* path_provider_foundation */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = path_provider_foundation; path = path_provider_foundation.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		AE78C4D80B392BEF71BCF2EDF8AC12B2 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; name = LICENSE; path = "../../../../../../../../../.pub-cache/hosted/pub.dev/audio_session-0.1.25/LICENSE"; sourceTree = "<group>"; };
+		AF05C793206FE4BE52B2ED70FBAB9814 /* AudioSource.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AudioSource.h; path = "../../../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/include/just_audio/AudioSource.h"; sourceTree = "<group>"; };
 		B00A5ECAED4CA0C16FF7C65365BC0334 /* Pods-RunnerTests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-RunnerTests-Info.plist"; sourceTree = "<group>"; };
 		B0BD57AB3672E53828D11C2A3368023A /* Pods-RunnerTests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-RunnerTests.modulemap"; sourceTree = "<group>"; };
+		B267085234428372F72946A72DB8BB7D /* flutter_tts-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "flutter_tts-Info.plist"; sourceTree = "<group>"; };
+		B4C675223D137D302B25BA37A563A791 /* just_audio.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = just_audio.podspec; path = "../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio.podspec"; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		B5CC6190183E5F625CBC8DCB4B6FC3D3 /* JustAudioPlugin.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = JustAudioPlugin.m; path = "../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/JustAudioPlugin.m"; sourceTree = "<group>"; };
+		B638740AC88A0CCDA003AE884A27FFBF /* just_audio-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "just_audio-dummy.m"; sourceTree = "<group>"; };
 		B703785507B22BAF0B800737429577EC /* Pods-Runner.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Runner.release.xcconfig"; sourceTree = "<group>"; };
-		B738FB1A0D7DF7EE8C442418FEF0F621 /* Flutter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Flutter.debug.xcconfig; sourceTree = "<group>"; };
+		BBF4F011344DD2BF8845CF1EB400A03F /* BetterEventChannel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = BetterEventChannel.m; path = "../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/BetterEventChannel.m"; sourceTree = "<group>"; };
+		BDA3B59F17E9788B31A9B4EE2C681110 /* messages.g.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = messages.g.swift; path = "../../../../../../../../../../../../.pub-cache/hosted/pub.dev/path_provider_foundation-2.5.1/darwin/path_provider_foundation/Sources/path_provider_foundation/messages.g.swift"; sourceTree = "<group>"; };
+		C1B74FB50B27FFF743C22BD4F80D3B16 /* PathProviderPlugin.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PathProviderPlugin.swift; path = "../../../../../../../../../../../../.pub-cache/hosted/pub.dev/path_provider_foundation-2.5.1/darwin/path_provider_foundation/Sources/path_provider_foundation/PathProviderPlugin.swift"; sourceTree = "<group>"; };
+		C209FA33F3949154627DECB6FFC0E81F /* audio_session.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = audio_session.podspec; path = "../../../../../../../../../.pub-cache/hosted/pub.dev/audio_session-0.1.25/ios/audio_session.podspec"; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
 		C24C1A035F22D24883C6F1876F274C6F /* Pods-Runner.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-Runner.modulemap"; sourceTree = "<group>"; };
 		C50FD10CD19FF6999637BA5ECAF1681B /* Pods-Runner.profile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-Runner.profile.xcconfig"; sourceTree = "<group>"; };
-		DDB4E223777427EBA6030FD4FD68BD2C /* path_provider_foundation-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "path_provider_foundation-Info.plist"; sourceTree = "<group>"; };
-		DF2ECDC314F8BA8C0D647F09183B97D5 /* path_provider_foundation-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "path_provider_foundation-dummy.m"; sourceTree = "<group>"; };
-		E4CD0BBED13BA7755F0827FDED21C2DA /* path_provider_foundation.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = path_provider_foundation.modulemap; sourceTree = "<group>"; };
+		C611C5FCBB4CE1E66822B168D2CAA471 /* LoopingAudioSource.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = LoopingAudioSource.h; path = "../../../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/include/just_audio/LoopingAudioSource.h"; sourceTree = "<group>"; };
+		C7099F0B3C1D7342D89B3D743B852E8A /* AudioSessionPlugin.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AudioSessionPlugin.m; path = "../../../../../../../../../../../../.pub-cache/hosted/pub.dev/audio_session-0.1.25/ios/audio_session/Sources/audio_session/AudioSessionPlugin.m"; sourceTree = "<group>"; };
+		C7769BBA5080A9F6883A6AB370757188 /* ClippingAudioSource.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ClippingAudioSource.m; path = "../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/ClippingAudioSource.m"; sourceTree = "<group>"; };
+		D4C4E39AB1FD710E58A8ADB36FB5B7B3 /* path_provider_foundation.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = path_provider_foundation.debug.xcconfig; sourceTree = "<group>"; };
+		D4EE9CBF9C309C67FF5D59CC47DEAC10 /* path_provider_foundation-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "path_provider_foundation-dummy.m"; sourceTree = "<group>"; };
+		D50282D755AC63098C16B60A9A80447B /* FlutterTtsPlugin.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FlutterTtsPlugin.h; path = "../../../../../../../../../../.pub-cache/hosted/pub.dev/flutter_tts-4.2.5/ios/Classes/FlutterTtsPlugin.h"; sourceTree = "<group>"; };
+		DA105FC7B7CEC70A42A6278B43296D3C /* audio_session */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = audio_session; path = audio_session.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		DA49CF5CDEF8BC70616690EAC35AE5C4 /* ConcatenatingAudioSource.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ConcatenatingAudioSource.m; path = "../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/ConcatenatingAudioSource.m"; sourceTree = "<group>"; };
+		DA735D3966C8088F97DF0EFC786FD8A4 /* JustAudioPlugin.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = JustAudioPlugin.h; path = "../../../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/include/just_audio/JustAudioPlugin.h"; sourceTree = "<group>"; };
+		DCDFB6A1828E506DBAC5DA4878CAF696 /* IndexedAudioSource.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = IndexedAudioSource.m; path = "../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/IndexedAudioSource.m"; sourceTree = "<group>"; };
+		E0D84BB7F45542DF93E043DE1431B861 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; name = LICENSE; path = "../../../../../../../../../.pub-cache/hosted/pub.dev/path_provider_foundation-2.5.1/LICENSE"; sourceTree = "<group>"; };
+		E3256B50E9F58EF4DD4CDD62BFED6A21 /* SwiftFlutterTtsPlugin.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SwiftFlutterTtsPlugin.swift; path = "../../../../../../../../../../.pub-cache/hosted/pub.dev/flutter_tts-4.2.5/ios/Classes/SwiftFlutterTtsPlugin.swift"; sourceTree = "<group>"; };
+		E43010E3C44B0F22CA2D8D4AD5AA14C6 /* ClippingAudioSource.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ClippingAudioSource.h; path = "../../../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/include/just_audio/ClippingAudioSource.h"; sourceTree = "<group>"; };
+		E47314D46941D35DE4E57D9485B9E017 /* flutter_tts-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "flutter_tts-umbrella.h"; sourceTree = "<group>"; };
+		E6F4BE8038D3CA9FCB6A8DE1349DE68B /* DarwinAudioSession.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = DarwinAudioSession.m; path = "../../../../../../../../../../../../.pub-cache/hosted/pub.dev/audio_session-0.1.25/ios/audio_session/Sources/audio_session/DarwinAudioSession.m"; sourceTree = "<group>"; };
 		E736E0C9C5B73D27B8865E363E2108AC /* Pods-RunnerTests.profile.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-RunnerTests.profile.xcconfig"; sourceTree = "<group>"; };
+		E78C6B6EAEB383B123AAD90BD529B3AE /* ResourceBundle-path_provider_foundation_privacy-path_provider_foundation-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-path_provider_foundation_privacy-path_provider_foundation-Info.plist"; sourceTree = "<group>"; };
 		E794494AB90477BA94C681E994ADF341 /* Pods-Runner-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-Runner-dummy.m"; sourceTree = "<group>"; };
 		ECDF6AA713870989438BA93B395DC557 /* Pods-Runner-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-Runner-acknowledgements.markdown"; sourceTree = "<group>"; };
-		F2A7826512A9C1DDDC8DABABFB0FBB52 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = "../../../../../../../../../../../../../.pub-cache/hosted/pub.dev/path_provider_foundation-2.5.1/darwin/path_provider_foundation/Sources/path_provider_foundation/Resources/PrivacyInfo.xcprivacy"; sourceTree = "<group>"; };
+		F1DD84B8775ACE8E38FEB0230C4F71B6 /* flutter_tts.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = flutter_tts.release.xcconfig; sourceTree = "<group>"; };
+		F43FE4258608DD1EA2F82D2D8E504688 /* flutter_tts */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = flutter_tts; path = flutter_tts.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F6E72A61683D2AA7CD0FC5072F740D1A /* path_provider_foundation.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = path_provider_foundation.podspec; path = "../../../../../../../../../.pub-cache/hosted/pub.dev/path_provider_foundation-2.5.1/darwin/path_provider_foundation.podspec"; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		FC857B965FC6FF879E85096577E21F1A /* path_provider_foundation.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = path_provider_foundation.release.xcconfig; sourceTree = "<group>"; };
+		FD627A1709AE826D2904745768BEF46A /* audio_session.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = audio_session.modulemap; sourceTree = "<group>"; };
+		FDBF23DBABCA4E1F196B68B1F09AE282 /* UriAudioSource.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = UriAudioSource.h; path = "../../../../../../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources/just_audio/include/just_audio/UriAudioSource.h"; sourceTree = "<group>"; };
+		FF96C93D223C69EA83DDDC216C703B28 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = "../../../../../../../../../../../../../.pub-cache/hosted/pub.dev/path_provider_foundation-2.5.1/darwin/path_provider_foundation/Sources/path_provider_foundation/Resources/PrivacyInfo.xcprivacy"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -133,139 +278,216 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		7134E0FCA7B3164ABEF7648D586C2596 /* Frameworks */ = {
+		500A9E825FA742504AB96E80F6D30C2E /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A0346930D3E7C682271A5688BE938AA2 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		C389DBC35AB9556764E38499A21EDF5B /* Frameworks */ = {
+		5B660E451346D4D1BE29A68BDA2CADAA /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				03482AA5B23075C4AD90987A5470577B /* Foundation.framework in Frameworks */,
+				D8EA1F94E5CC3FC8D95C47133B168023 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8F1E1927D0A867870DDA6FE946167051 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7524EB3A24ACC194B991EC111C6AF410 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9BA899EF3F5DCD74ADAFC2EDB5F77D5D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4B34305AB0B7DF3333E7BF96D0E5FD51 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ADAB0C547AB727B645FBBF858DC49A2B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		00488D95407DE2A596A51DB9EC6ED32F /* Support Files */ = {
+		00FE408830C8FDAACB43BFB4BBCA0DC5 /* .. */ = {
 			isa = PBXGroup;
 			children = (
-				B738FB1A0D7DF7EE8C442418FEF0F621 /* Flutter.debug.xcconfig */,
-				A6BE7892B260D891DF6066612190D39C /* Flutter.release.xcconfig */,
-			);
-			name = "Support Files";
-			path = "../Pods/Target Support Files/Flutter";
-			sourceTree = "<group>";
-		};
-		042D3FDE1E08AF349ED6B3B28EC3C026 /* Pod */ = {
-			isa = PBXGroup;
-			children = (
-				88B1190E2BA1BE36FFF70C3C184ABB32 /* Flutter.podspec */,
-			);
-			name = Pod;
-			sourceTree = "<group>";
-		};
-		07D55C95E9D93D0A69B25982273A12EA /* .. */ = {
-			isa = PBXGroup;
-			children = (
-				FB77D7EAB3F9F1E0697B02E367A2896C /* .. */,
+				5CD2FD2E75B1A03293309D4E9716A686 /* .. */,
 			);
 			name = ..;
 			path = ..;
 			sourceTree = "<group>";
 		};
-		0AB3D9BFE0B44AE76C1B7D83F9610518 /* .. */ = {
+		04D32F4B418D2CE1592CB157CA1939B6 /* ios */ = {
 			isa = PBXGroup;
 			children = (
-				7D7CE820BBFA6E62B64D0FA13EA6745F /* Documents */,
-			);
-			name = ..;
-			path = .;
-			sourceTree = "<group>";
-		};
-		0DDD84D6A929B43A3E10548C2E287718 /* GitHub */ = {
-			isa = PBXGroup;
-			children = (
-				23DA1BB42FB056E5C07B45ED222A8784 /* agencyhealth */,
-			);
-			name = GitHub;
-			path = GitHub;
-			sourceTree = "<group>";
-		};
-		0E8F7DA94703F37C6B269A441CFBC92B /* ios */ = {
-			isa = PBXGroup;
-			children = (
-				121C372C679FA0B8D5205841CC45A60C /* .symlinks */,
+				E0ED6FCB9ED52A5E78F41532DF74EA95 /* Classes */,
 			);
 			name = ios;
 			path = ios;
 			sourceTree = "<group>";
 		};
-		10AB52FEA010D385D7BF10F38DEA9AAC /* .. */ = {
+		06F29AD936E1A2B2D8BFCED14C52CBAA /* .symlinks */ = {
 			isa = PBXGroup;
 			children = (
-				D121DB4C0B051F6C52D83877261C4A11 /* .. */,
-			);
-			name = ..;
-			path = ..;
-			sourceTree = "<group>";
-		};
-		121C372C679FA0B8D5205841CC45A60C /* .symlinks */ = {
-			isa = PBXGroup;
-			children = (
-				5DDA7F746A7FA7D61C41354E0DEC34B9 /* plugins */,
+				22EF8B1EE55A3842EC7EFDA069C3E024 /* plugins */,
 			);
 			name = .symlinks;
 			path = .symlinks;
 			sourceTree = "<group>";
 		};
-		122A3F44985FC1C673B33A3B87A1934A /* Documents */ = {
+		0AA49CAF49A054B551B81178C51EFEF2 /* .. */ = {
 			isa = PBXGroup;
 			children = (
-				85345A42B0C709EE4516DC6ECED56840 /* GitHub */,
+				F81F7B7D598A12AD3134E8DA74EB49C1 /* Documents */,
 			);
-			name = Documents;
-			path = Documents;
+			name = ..;
+			path = ..;
 			sourceTree = "<group>";
 		};
-		1DA342E6262F0DCABAD58043FA83B83A /* path_provider_foundation */ = {
+		0B347DBCD7E00C73FD5DCC3047989AD5 /* agencyhealth */ = {
 			isa = PBXGroup;
 			children = (
-				4270F7C5682C6147DB90911330585B44 /* Sources */,
-			);
-			name = path_provider_foundation;
-			path = path_provider_foundation;
-			sourceTree = "<group>";
-		};
-		1E36122484E7A53D9A4DB750C5B4C2B1 /* Pod */ = {
-			isa = PBXGroup;
-			children = (
-				60A0F42E8CB509122803BAD2399E7B8B /* LICENSE */,
-				8A4989A91D4E93B8AA1DEC9C4CB1BEB3 /* path_provider_foundation.podspec */,
-			);
-			name = Pod;
-			sourceTree = "<group>";
-		};
-		23DA1BB42FB056E5C07B45ED222A8784 /* agencyhealth */ = {
-			isa = PBXGroup;
-			children = (
-				BABF9D809C08DF5EE1C984ADC1CFAA4C /* flutter_app */,
+				6334F5348C9EAB136C5FF1599F01CF5E /* flutter_app */,
 			);
 			name = agencyhealth;
 			path = agencyhealth;
 			sourceTree = "<group>";
 		};
-		291A7080639381EB2E13EE7C5D5627D6 /* darwin */ = {
+		0D1408033FB7BE4BF43C1AA2C100D0F0 /* .. */ = {
 			isa = PBXGroup;
 			children = (
-				1DA342E6262F0DCABAD58043FA83B83A /* path_provider_foundation */,
+				43BD15D5A817941EB2F5AAC92B645046 /* .. */,
 			);
-			name = darwin;
-			path = darwin;
+			name = ..;
+			path = "../../../../../../../../../.pub-cache/hosted/pub.dev/flutter_tts-4.2.5/ios";
+			sourceTree = "<group>";
+		};
+		0D752E5EDCA80E5570585D3F0866C4AF /* GitHub */ = {
+			isa = PBXGroup;
+			children = (
+				8DE929D4DA00D5CA025C6DEA08B6683C /* agencyhealth */,
+			);
+			name = GitHub;
+			path = GitHub;
+			sourceTree = "<group>";
+		};
+		0EF13D79DFAD89300225A3C0602DF686 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FF96C93D223C69EA83DDDC216C703B28 /* PrivacyInfo.xcprivacy */,
+			);
+			name = Resources;
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		114716E3486116B633AB76FBE98089AA /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				FD627A1709AE826D2904745768BEF46A /* audio_session.modulemap */,
+				4E5D4AB3FDBC654288CFCA57EABE6B2F /* audio_session-dummy.m */,
+				7222DE2C93DA4BDC40E978B70BA083B1 /* audio_session-Info.plist */,
+				3C87BA0B543E6EC7A8F1E7DBD18F3FAA /* audio_session-prefix.pch */,
+				4D6B39A3851D82F2873E95A1FE2B9468 /* audio_session-umbrella.h */,
+				67C8151FC33F46BC26FB361D7E37785A /* audio_session.debug.xcconfig */,
+				694272E17EC59F1EE9C583887AF60A79 /* audio_session.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../../../../Pods/Target Support Files/audio_session";
+			sourceTree = "<group>";
+		};
+		11C965CA7BE01FAE5C4E0DB5E3A004C5 /* path_provider_foundation */ = {
+			isa = PBXGroup;
+			children = (
+				E184456D0BB76D33053F494A66DF0C80 /* Sources */,
+			);
+			name = path_provider_foundation;
+			path = path_provider_foundation;
+			sourceTree = "<group>";
+		};
+		1B6885EAF1E0FE12F788857E37BFF1FC /* ios */ = {
+			isa = PBXGroup;
+			children = (
+				F324702F38C7F2936C5C8DED94F236FC /* .symlinks */,
+			);
+			name = ios;
+			path = ios;
+			sourceTree = "<group>";
+		};
+		1EB0C2BE8AE1407E49D7BF30113E0D22 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				4E67DD9FAA269CB51C0CE83E70880BB9 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		1F31707DE21F50E2196914C6953D7539 /* flutter_tts */ = {
+			isa = PBXGroup;
+			children = (
+				04D32F4B418D2CE1592CB157CA1939B6 /* ios */,
+			);
+			name = flutter_tts;
+			path = flutter_tts;
+			sourceTree = "<group>";
+		};
+		20B6EDC9F1C0955F0DFEDF72B6A9C096 /* .symlinks */ = {
+			isa = PBXGroup;
+			children = (
+				C29D2C14FD4CCDB76AA706B31B10ED62 /* plugins */,
+			);
+			name = .symlinks;
+			path = .symlinks;
+			sourceTree = "<group>";
+		};
+		22EF8B1EE55A3842EC7EFDA069C3E024 /* plugins */ = {
+			isa = PBXGroup;
+			children = (
+				DB628DE310570CD485E82314987067F6 /* path_provider_foundation */,
+			);
+			name = plugins;
+			path = plugins;
+			sourceTree = "<group>";
+		};
+		23CBB2060091694AB0C94683213ACD7E /* GitHub */ = {
+			isa = PBXGroup;
+			children = (
+				31AAD520B4390D50F1E792876F5A010C /* agencyhealth */,
+			);
+			name = GitHub;
+			path = GitHub;
+			sourceTree = "<group>";
+		};
+		23E13F9FC2589B504E5D445031411FB0 /* audio_session */ = {
+			isa = PBXGroup;
+			children = (
+				A39676747D0A7D8E941C1D531F70E952 /* .. */,
+				5FB8C6710D0F2FE7F6377128B6A389F9 /* Pod */,
+				114716E3486116B633AB76FBE98089AA /* Support Files */,
+			);
+			name = audio_session;
+			path = ../.symlinks/plugins/audio_session/ios;
+			sourceTree = "<group>";
+		};
+		2D87706ADC6B5A8BCEE9FD66E154C45C /* GitHub */ = {
+			isa = PBXGroup;
+			children = (
+				D032F9D7E3120433518D5F75E167047B /* agencyhealth */,
+			);
+			name = GitHub;
+			path = GitHub;
 			sourceTree = "<group>";
 		};
 		2DB8426A477BA92773F00012EBA84D53 /* Targets Support Files */ = {
@@ -277,52 +499,168 @@
 			name = "Targets Support Files";
 			sourceTree = "<group>";
 		};
-		35FCD9782F82D249B11B6AB7B2521045 /* .. */ = {
+		2EC228987F5E0CF8E9E93DAEE744B160 /* flutter_app */ = {
 			isa = PBXGroup;
 			children = (
-				CB868102ECCB11C9C629B3295F97CC96 /* .. */,
+				1B6885EAF1E0FE12F788857E37BFF1FC /* ios */,
 			);
-			name = ..;
-			path = "../../../../../../../../../.pub-cache/hosted/pub.dev/path_provider_foundation-2.5.1/darwin/path_provider_foundation/Sources";
+			name = flutter_app;
+			path = flutter_app;
 			sourceTree = "<group>";
 		};
-		4270F7C5682C6147DB90911330585B44 /* Sources */ = {
+		31AAD520B4390D50F1E792876F5A010C /* agencyhealth */ = {
 			isa = PBXGroup;
 			children = (
-				4EB6AFF7F383B9F3BCA88EDCBC8A1C22 /* path_provider_foundation */,
+				EBA525DD359A0F2913D8E31DCECC4C69 /* flutter_app */,
+			);
+			name = agencyhealth;
+			path = agencyhealth;
+			sourceTree = "<group>";
+		};
+		35BB598A2DE12C382D77CE1ADA335803 /* just_audio */ = {
+			isa = PBXGroup;
+			children = (
+				0508DA7BB51CD7AF81CFFCA793D61E5C /* AudioPlayer.m */,
+				5A8EA080988ED1C46591563B6ACB34A6 /* AudioSource.m */,
+				BBF4F011344DD2BF8845CF1EB400A03F /* BetterEventChannel.m */,
+				C7769BBA5080A9F6883A6AB370757188 /* ClippingAudioSource.m */,
+				DA49CF5CDEF8BC70616690EAC35AE5C4 /* ConcatenatingAudioSource.m */,
+				DCDFB6A1828E506DBAC5DA4878CAF696 /* IndexedAudioSource.m */,
+				3A20DD9EEB45CB0145DD850FE36BA71A /* IndexedPlayerItem.m */,
+				B5CC6190183E5F625CBC8DCB4B6FC3D3 /* JustAudioPlugin.m */,
+				82F5E87E909B2670C52B7F7DD2A4AD41 /* LoadControl.m */,
+				2E1F25273B50EEAE467155E110DDBD15 /* LoopingAudioSource.m */,
+				A2E681F4FDD013A304F3C201AD79A236 /* UriAudioSource.m */,
+				D3F8E0FE1FD9ED6AA62DE7BA23339463 /* include */,
+			);
+			name = just_audio;
+			path = just_audio;
+			sourceTree = "<group>";
+		};
+		3C1B53E76BE5F85ABB2EF6D1F7F66D2D /* ios */ = {
+			isa = PBXGroup;
+			children = (
+				06F29AD936E1A2B2D8BFCED14C52CBAA /* .symlinks */,
+			);
+			name = ios;
+			path = ios;
+			sourceTree = "<group>";
+		};
+		3C204AE7A16EA857DA93CF52C309C8EE /* agencyhealth */ = {
+			isa = PBXGroup;
+			children = (
+				8EDA607665731FBE39796754482DBCEC /* flutter_app */,
+			);
+			name = agencyhealth;
+			path = agencyhealth;
+			sourceTree = "<group>";
+		};
+		3CB87C6AF76D57B96C5BB173C1827169 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				23DD7275F4A05FD7F518C83A7786653E /* Flutter.debug.xcconfig */,
+				269655E75EFF6F325E31C1C8910680F2 /* Flutter.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Pods/Target Support Files/Flutter";
+			sourceTree = "<group>";
+		};
+		3E6EFD52FFBA71AE0898A3AADF422458 /* plugins */ = {
+			isa = PBXGroup;
+			children = (
+				70C32E40310A5812BCAEB6C8FADEACD3 /* just_audio */,
+			);
+			name = plugins;
+			path = plugins;
+			sourceTree = "<group>";
+		};
+		3F7DA9BE5382B664F26B93A48F06FA06 /* darwin */ = {
+			isa = PBXGroup;
+			children = (
+				DD49E04333F22263C76DD9D46CE17010 /* path_provider_foundation */,
+			);
+			name = darwin;
+			path = darwin;
+			sourceTree = "<group>";
+		};
+		3FF8EF656DF7AC1A74DDFB56EE685FD1 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				0B010135B3ABC684872B536CF048F335 /* path_provider_foundation.modulemap */,
+				D4EE9CBF9C309C67FF5D59CC47DEAC10 /* path_provider_foundation-dummy.m */,
+				AA401EDB733C4C21690F394BEFF1E07C /* path_provider_foundation-Info.plist */,
+				5F438E618CC409C5B4AE41752136CAC1 /* path_provider_foundation-prefix.pch */,
+				5B4256435D2CE8C33DBC1FF30C115B26 /* path_provider_foundation-umbrella.h */,
+				D4C4E39AB1FD710E58A8ADB36FB5B7B3 /* path_provider_foundation.debug.xcconfig */,
+				FC857B965FC6FF879E85096577E21F1A /* path_provider_foundation.release.xcconfig */,
+				E78C6B6EAEB383B123AAD90BD529B3AE /* ResourceBundle-path_provider_foundation_privacy-path_provider_foundation-Info.plist */,
+			);
+			name = "Support Files";
+			path = "../../../../Pods/Target Support Files/path_provider_foundation";
+			sourceTree = "<group>";
+		};
+		435B78DEE7E7D6297FF4FDCC56CF8B64 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				8BA9A4856186E4800193E859C78624CC /* Documents */,
+			);
+			name = ..;
+			path = .;
+			sourceTree = "<group>";
+		};
+		43BD15D5A817941EB2F5AAC92B645046 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				00FE408830C8FDAACB43BFB4BBCA0DC5 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		43FA306B6CEDC102F498C94211DB7775 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				705B86C54ED52E1DFCA1885D34FB5DA9 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		4961263AE48C830E93FAC8E393770952 /* audio_session */ = {
+			isa = PBXGroup;
+			children = (
+				97B18EF4B7BD2AD1572803E8CE950122 /* AudioSessionPlugin.h */,
+				0761FDA37ACAF7CCC643FD20166B2D3A /* DarwinAudioSession.h */,
+			);
+			name = audio_session;
+			path = audio_session;
+			sourceTree = "<group>";
+		};
+		4BD8F1752A7B14344BF1EBF5B377010C /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				DB38CE50BBB9350A61670C3A09307401 /* audio_session */,
 			);
 			name = Sources;
 			path = Sources;
 			sourceTree = "<group>";
 		};
-		4CF57792CF71068D51701023E80DA989 /* path_provider_foundation */ = {
+		4E67DD9FAA269CB51C0CE83E70880BB9 /* .. */ = {
 			isa = PBXGroup;
 			children = (
-				35FCD9782F82D249B11B6AB7B2521045 /* .. */,
-				1E36122484E7A53D9A4DB750C5B4C2B1 /* Pod */,
-				CE4A563D8DBED55454DDA3ADA2C6DA3E /* Support Files */,
+				76DA574EE5F64049ADC9B3B2E559A585 /* Documents */,
 			);
-			name = path_provider_foundation;
-			path = ../.symlinks/plugins/path_provider_foundation/darwin;
+			name = ..;
+			path = ..;
 			sourceTree = "<group>";
 		};
-		4EB6AFF7F383B9F3BCA88EDCBC8A1C22 /* path_provider_foundation */ = {
+		4EA5933E163EA65A9D47E576B18E5046 /* Sources */ = {
 			isa = PBXGroup;
 			children = (
-				9D195D5D81DE25C98A4C9F053F5725C6 /* Resources */,
+				A459442EEEA93DD328779C247596EDA4 /* path_provider_foundation */,
 			);
-			name = path_provider_foundation;
-			path = path_provider_foundation;
-			sourceTree = "<group>";
-		};
-		50AF8A8FF7E08A869C05B85BE20542A5 /* Flutter */ = {
-			isa = PBXGroup;
-			children = (
-				042D3FDE1E08AF349ED6B3B28EC3C026 /* Pod */,
-				00488D95407DE2A596A51DB9EC6ED32F /* Support Files */,
-			);
-			name = Flutter;
-			path = ../Flutter;
+			name = Sources;
+			path = Sources;
 			sourceTree = "<group>";
 		};
 		537E840C4F4E30B706FD9D64B15C53A7 /* Pods-RunnerTests */ = {
@@ -342,186 +680,453 @@
 			path = "Target Support Files/Pods-RunnerTests";
 			sourceTree = "<group>";
 		};
-		5DDA7F746A7FA7D61C41354E0DEC34B9 /* plugins */ = {
+		576645279A12D30D070914E8F97B6DD5 /* ios */ = {
 			isa = PBXGroup;
 			children = (
-				957CB96D536709638BE7EAB7C2A6F97F /* path_provider_foundation */,
+				D62E6159A9F3E868FA51EDB5D569AF4B /* .symlinks */,
 			);
-			name = plugins;
-			path = plugins;
+			name = ios;
+			path = ios;
 			sourceTree = "<group>";
 		};
-		6436118CF08BB51AC0F38798FD21C700 /* path_provider_foundation */ = {
+		5B05341FDC7C26A753D1A517361FB173 /* Sources */ = {
 			isa = PBXGroup;
 			children = (
-				97865CDAB277C7022C9A346525578CE7 /* Sources */,
-			);
-			name = path_provider_foundation;
-			path = path_provider_foundation;
-			sourceTree = "<group>";
-		};
-		6A53FD638EF92DCED574F13D8372B988 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				AE157A33FEF959A214796BFF348717F6 /* path_provider_foundation */,
-				3DBD4BADE27F8B91024E4B4B4DD75DB5 /* path_provider_foundation-path_provider_foundation_privacy */,
-				669E8F25E1897672BDB80B7EB784DA24 /* Pods-Runner */,
-				6C3345B1B3CAEDF5B03B1F731FDC492E /* Pods-RunnerTests */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		75F2A28C6080F6D8CDAC8C5D96346494 /* Development Pods */ = {
-			isa = PBXGroup;
-			children = (
-				50AF8A8FF7E08A869C05B85BE20542A5 /* Flutter */,
-				4CF57792CF71068D51701023E80DA989 /* path_provider_foundation */,
-			);
-			name = "Development Pods";
-			sourceTree = "<group>";
-		};
-		7B7C388DE6EBFB2F7CDF1878BF004243 /* plugins */ = {
-			isa = PBXGroup;
-			children = (
-				7B7FDA3444526E2DBE1253E0731DAD3C /* path_provider_foundation */,
-			);
-			name = plugins;
-			path = plugins;
-			sourceTree = "<group>";
-		};
-		7B7FDA3444526E2DBE1253E0731DAD3C /* path_provider_foundation */ = {
-			isa = PBXGroup;
-			children = (
-				FDCE622910F4783CF703BF27D8906DAB /* darwin */,
-			);
-			name = path_provider_foundation;
-			path = path_provider_foundation;
-			sourceTree = "<group>";
-		};
-		7D7CE820BBFA6E62B64D0FA13EA6745F /* Documents */ = {
-			isa = PBXGroup;
-			children = (
-				0DDD84D6A929B43A3E10548C2E287718 /* GitHub */,
-			);
-			name = Documents;
-			path = Documents;
-			sourceTree = "<group>";
-		};
-		8018661BA822DCE134FE4A3B19EEE987 /* flutter_app */ = {
-			isa = PBXGroup;
-			children = (
-				E745A8F48719C78EC1DCB69920F6EE7C /* ios */,
-			);
-			name = flutter_app;
-			path = flutter_app;
-			sourceTree = "<group>";
-		};
-		85345A42B0C709EE4516DC6ECED56840 /* GitHub */ = {
-			isa = PBXGroup;
-			children = (
-				E2F07A23A6AC1BB15A6B5B860FAB4743 /* agencyhealth */,
-			);
-			name = GitHub;
-			path = GitHub;
-			sourceTree = "<group>";
-		};
-		957CB96D536709638BE7EAB7C2A6F97F /* path_provider_foundation */ = {
-			isa = PBXGroup;
-			children = (
-				291A7080639381EB2E13EE7C5D5627D6 /* darwin */,
-			);
-			name = path_provider_foundation;
-			path = path_provider_foundation;
-			sourceTree = "<group>";
-		};
-		97865CDAB277C7022C9A346525578CE7 /* Sources */ = {
-			isa = PBXGroup;
-			children = (
-				E084E218904E2304060389E34A13ACA0 /* path_provider_foundation */,
+				35BB598A2DE12C382D77CE1ADA335803 /* just_audio */,
 			);
 			name = Sources;
 			path = Sources;
 			sourceTree = "<group>";
 		};
-		9D195D5D81DE25C98A4C9F053F5725C6 /* Resources */ = {
+		5CD2FD2E75B1A03293309D4E9716A686 /* .. */ = {
 			isa = PBXGroup;
 			children = (
-				F2A7826512A9C1DDDC8DABABFB0FBB52 /* PrivacyInfo.xcprivacy */,
-			);
-			name = Resources;
-			path = Resources;
-			sourceTree = "<group>";
-		};
-		ADB9D14E97F6787440F30D5BD3B975EA /* .. */ = {
-			isa = PBXGroup;
-			children = (
-				07D55C95E9D93D0A69B25982273A12EA /* .. */,
+				C1D8F1D09AD6AC308E2564AD2C6D77DB /* .. */,
 			);
 			name = ..;
 			path = ..;
 			sourceTree = "<group>";
 		};
-		B96B9B53639768EF98513D952A1E735C /* .symlinks */ = {
+		5E16112F27E0106221FF83B5F219E013 /* .. */ = {
 			isa = PBXGroup;
 			children = (
-				7B7C388DE6EBFB2F7CDF1878BF004243 /* plugins */,
+				CC68EDB143E3A874B09639B1B874C865 /* Documents */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		5F53C441C700A19470677F8FFBAA88FA /* .symlinks */ = {
+			isa = PBXGroup;
+			children = (
+				8FE90BA22D7C8F73469BCF0089CC0FF7 /* plugins */,
 			);
 			name = .symlinks;
 			path = .symlinks;
 			sourceTree = "<group>";
 		};
-		BABF9D809C08DF5EE1C984ADC1CFAA4C /* flutter_app */ = {
+		5FB8C6710D0F2FE7F6377128B6A389F9 /* Pod */ = {
 			isa = PBXGroup;
 			children = (
-				0E8F7DA94703F37C6B269A441CFBC92B /* ios */,
+				C209FA33F3949154627DECB6FFC0E81F /* audio_session.podspec */,
+				AE78C4D80B392BEF71BCF2EDF8AC12B2 /* LICENSE */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		6279B122B6EA88EB6069333A3AD45FA5 /* flutter_tts */ = {
+			isa = PBXGroup;
+			children = (
+				0D1408033FB7BE4BF43C1AA2C100D0F0 /* .. */,
+				6AB27FAE87B0097036AB4043E1CCC321 /* Pod */,
+				8EDF7DD0366D78A82BEFBEBF2613FDAF /* Support Files */,
+			);
+			name = flutter_tts;
+			path = ../.symlinks/plugins/flutter_tts/ios;
+			sourceTree = "<group>";
+		};
+		6334F5348C9EAB136C5FF1599F01CF5E /* flutter_app */ = {
+			isa = PBXGroup;
+			children = (
+				E9E958033DFB9C5EE8724F0E20876247 /* ios */,
 			);
 			name = flutter_app;
 			path = flutter_app;
 			sourceTree = "<group>";
 		};
-		CB868102ECCB11C9C629B3295F97CC96 /* .. */ = {
+		6AB27FAE87B0097036AB4043E1CCC321 /* Pod */ = {
 			isa = PBXGroup;
 			children = (
-				E692A5529D277636162F7D694B4C598E /* .. */,
+				7FC85F281A0CCDEDE71D6536E2F380D5 /* flutter_tts.podspec */,
+				6710BC421705D498E4CF86A7F40BA1B5 /* LICENSE */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		6BA094DB82FBDB3DBF207A02CBD1B8A4 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				F66E7C5B3C83EE2EB897D2E8728E3040 /* .. */,
 			);
 			name = ..;
 			path = ..;
 			sourceTree = "<group>";
 		};
-		CE4A563D8DBED55454DDA3ADA2C6DA3E /* Support Files */ = {
+		6D11AA5E9F0B065A7766BB912548927D /* .. */ = {
 			isa = PBXGroup;
 			children = (
-				E4CD0BBED13BA7755F0827FDED21C2DA /* path_provider_foundation.modulemap */,
-				DF2ECDC314F8BA8C0D647F09183B97D5 /* path_provider_foundation-dummy.m */,
-				DDB4E223777427EBA6030FD4FD68BD2C /* path_provider_foundation-Info.plist */,
-				7B32AF5FF80CD0DE881A62F24F4604EA /* path_provider_foundation-prefix.pch */,
-				46CC4D2219CFE851642960BA500762BE /* path_provider_foundation-umbrella.h */,
-				5CDA7DB16B84942103283FD05C9D6E93 /* path_provider_foundation.debug.xcconfig */,
-				455D20099A1A8BA2CB49BB58C670280C /* path_provider_foundation.release.xcconfig */,
-				3F561ECC7DFBF6ADDC4FFC3E429C8DA8 /* ResourceBundle-path_provider_foundation_privacy-path_provider_foundation-Info.plist */,
+				E2E40A96ADC6C9E220EB5EC1F3C6E0F9 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		6DB84882125188E98AD2DC856B8A5728 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				BA5C7665782B7047FCC5F0ED3CB57412 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		6E652F4B24D02586E218B3C358A51470 /* path_provider_foundation */ = {
+			isa = PBXGroup;
+			children = (
+				FA65F2DF8BD594999B629583C3D6ED2E /* darwin */,
+			);
+			name = path_provider_foundation;
+			path = path_provider_foundation;
+			sourceTree = "<group>";
+		};
+		705B86C54ED52E1DFCA1885D34FB5DA9 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				6D11AA5E9F0B065A7766BB912548927D /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		70C32E40310A5812BCAEB6C8FADEACD3 /* just_audio */ = {
+			isa = PBXGroup;
+			children = (
+				84CB232CCD4DF1C206BBF5EFC1043965 /* darwin */,
+			);
+			name = just_audio;
+			path = just_audio;
+			sourceTree = "<group>";
+		};
+		765C52CF3BD35F83D964EF2394F369A3 /* just_audio */ = {
+			isa = PBXGroup;
+			children = (
+				5B05341FDC7C26A753D1A517361FB173 /* Sources */,
+			);
+			name = just_audio;
+			path = just_audio;
+			sourceTree = "<group>";
+		};
+		76DA574EE5F64049ADC9B3B2E559A585 /* Documents */ = {
+			isa = PBXGroup;
+			children = (
+				996D7A7C41208461314301F8CD6AB0FD /* GitHub */,
+			);
+			name = Documents;
+			path = Documents;
+			sourceTree = "<group>";
+		};
+		78693689DD13C51C1A05BAC53DCA3857 /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				23E13F9FC2589B504E5D445031411FB0 /* audio_session */,
+				EEB9FFBFE886669CB6BE66A67377E71A /* Flutter */,
+				6279B122B6EA88EB6069333A3AD45FA5 /* flutter_tts */,
+				B51BE69D1C9A9889F74EC31123EF58EC /* just_audio */,
+				F7ED39EC3CA8E3EC07572BA6B68F5B7F /* path_provider_foundation */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		7A57ED8D1DFB248711380B56391DA56B /* GitHub */ = {
+			isa = PBXGroup;
+			children = (
+				3C204AE7A16EA857DA93CF52C309C8EE /* agencyhealth */,
+			);
+			name = GitHub;
+			path = GitHub;
+			sourceTree = "<group>";
+		};
+		81AE41FA0197B1B4E50C4BD30F2FD70A /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				89BCF724DE8CDFDC5D99844C01235CBD /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		8398D9F3064E569EEE009B1CCAD2D675 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				6DB84882125188E98AD2DC856B8A5728 /* .. */,
+			);
+			name = ..;
+			path = "../../../../../../../../../.pub-cache/hosted/pub.dev/path_provider_foundation-2.5.1/darwin/path_provider_foundation/Sources";
+			sourceTree = "<group>";
+		};
+		84CB232CCD4DF1C206BBF5EFC1043965 /* darwin */ = {
+			isa = PBXGroup;
+			children = (
+				765C52CF3BD35F83D964EF2394F369A3 /* just_audio */,
+			);
+			name = darwin;
+			path = darwin;
+			sourceTree = "<group>";
+		};
+		89BCF724DE8CDFDC5D99844C01235CBD /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				FC230A78176EF74B6BC06EE5EDF04094 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		8BA9A4856186E4800193E859C78624CC /* Documents */ = {
+			isa = PBXGroup;
+			children = (
+				23CBB2060091694AB0C94683213ACD7E /* GitHub */,
+			);
+			name = Documents;
+			path = Documents;
+			sourceTree = "<group>";
+		};
+		8DE929D4DA00D5CA025C6DEA08B6683C /* agencyhealth */ = {
+			isa = PBXGroup;
+			children = (
+				2EC228987F5E0CF8E9E93DAEE744B160 /* flutter_app */,
+			);
+			name = agencyhealth;
+			path = agencyhealth;
+			sourceTree = "<group>";
+		};
+		8EDA607665731FBE39796754482DBCEC /* flutter_app */ = {
+			isa = PBXGroup;
+			children = (
+				3C1B53E76BE5F85ABB2EF6D1F7F66D2D /* ios */,
+			);
+			name = flutter_app;
+			path = flutter_app;
+			sourceTree = "<group>";
+		};
+		8EDF7DD0366D78A82BEFBEBF2613FDAF /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				AA86E3891CAE76E93F19582B386D7B80 /* flutter_tts.modulemap */,
+				07895AE8D6AEA7558F5C1D48F8FE9459 /* flutter_tts-dummy.m */,
+				B267085234428372F72946A72DB8BB7D /* flutter_tts-Info.plist */,
+				08BAB1505D1C0E25E0400B53CECF665F /* flutter_tts-prefix.pch */,
+				E47314D46941D35DE4E57D9485B9E017 /* flutter_tts-umbrella.h */,
+				710CFFC8E812C33AC28EC895432FE434 /* flutter_tts.debug.xcconfig */,
+				F1DD84B8775ACE8E38FEB0230C4F71B6 /* flutter_tts.release.xcconfig */,
 			);
 			name = "Support Files";
-			path = "../../../../Pods/Target Support Files/path_provider_foundation";
+			path = "../../../../Pods/Target Support Files/flutter_tts";
+			sourceTree = "<group>";
+		};
+		8FE90BA22D7C8F73469BCF0089CC0FF7 /* plugins */ = {
+			isa = PBXGroup;
+			children = (
+				D889CDBB7A56323A04D9D459729709E4 /* audio_session */,
+			);
+			name = plugins;
+			path = plugins;
+			sourceTree = "<group>";
+		};
+		9233D923EB6AE7FDCE56568A5E380B3B /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				0AA49CAF49A054B551B81178C51EFEF2 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		946BE1AC143E752EEC91B8B4FE4329B1 /* just_audio */ = {
+			isa = PBXGroup;
+			children = (
+				876F9BCAF442C970A6C1046445211440 /* AudioPlayer.h */,
+				AF05C793206FE4BE52B2ED70FBAB9814 /* AudioSource.h */,
+				047AE0657753349447B5820A8A8C8B82 /* BetterEventChannel.h */,
+				E43010E3C44B0F22CA2D8D4AD5AA14C6 /* ClippingAudioSource.h */,
+				2AC69309DB78853F017A4DD927B90701 /* ConcatenatingAudioSource.h */,
+				3F3EA287FB160935B74F9699006446FF /* IndexedAudioSource.h */,
+				27F13F25929844D64BB09DCEB9E25681 /* IndexedPlayerItem.h */,
+				DA735D3966C8088F97DF0EFC786FD8A4 /* JustAudioPlugin.h */,
+				002ECDDC5B05D9A8E92CB3098ACCF75B /* LoadControl.h */,
+				C611C5FCBB4CE1E66822B168D2CAA471 /* LoopingAudioSource.h */,
+				FDBF23DBABCA4E1F196B68B1F09AE282 /* UriAudioSource.h */,
+			);
+			name = just_audio;
+			path = just_audio;
+			sourceTree = "<group>";
+		};
+		996D7A7C41208461314301F8CD6AB0FD /* GitHub */ = {
+			isa = PBXGroup;
+			children = (
+				0B347DBCD7E00C73FD5DCC3047989AD5 /* agencyhealth */,
+			);
+			name = GitHub;
+			path = GitHub;
+			sourceTree = "<group>";
+		};
+		9EBF016470CFE0B59BA1494929772E5B /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				43FA306B6CEDC102F498C94211DB7775 /* .. */,
+			);
+			name = ..;
+			path = "../../../../../../../../../.pub-cache/hosted/pub.dev/just_audio-0.9.46/darwin/just_audio/Sources";
+			sourceTree = "<group>";
+		};
+		A202098F5ACFA28F9A1E9A3E6DCF2D9F /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				E0D84BB7F45542DF93E043DE1431B861 /* LICENSE */,
+				F6E72A61683D2AA7CD0FC5072F740D1A /* path_provider_foundation.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		A39676747D0A7D8E941C1D531F70E952 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				6BA094DB82FBDB3DBF207A02CBD1B8A4 /* .. */,
+			);
+			name = ..;
+			path = "../../../../../../../../../.pub-cache/hosted/pub.dev/audio_session-0.1.25/ios/audio_session/Sources";
+			sourceTree = "<group>";
+		};
+		A459442EEEA93DD328779C247596EDA4 /* path_provider_foundation */ = {
+			isa = PBXGroup;
+			children = (
+				BDA3B59F17E9788B31A9B4EE2C681110 /* messages.g.swift */,
+				C1B74FB50B27FFF743C22BD4F80D3B16 /* PathProviderPlugin.swift */,
+			);
+			name = path_provider_foundation;
+			path = path_provider_foundation;
+			sourceTree = "<group>";
+		};
+		A7C920A7CBF99D6F4BB47C7419280BFC /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				E21456381739AA102471AA97E82C4EFE /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		AADA7303382F56CEDE335AFCA316B881 /* ios */ = {
+			isa = PBXGroup;
+			children = (
+				BD4106D8AFAA9CE6F3B03BD9EC9F4261 /* audio_session */,
+			);
+			name = ios;
+			path = ios;
+			sourceTree = "<group>";
+		};
+		B51BE69D1C9A9889F74EC31123EF58EC /* just_audio */ = {
+			isa = PBXGroup;
+			children = (
+				9EBF016470CFE0B59BA1494929772E5B /* .. */,
+				CEB1157FF07C080DD707F0A219963C2A /* Pod */,
+				E18411740B7CFD866840906079E1E5E6 /* Support Files */,
+			);
+			name = just_audio;
+			path = ../.symlinks/plugins/just_audio/darwin;
+			sourceTree = "<group>";
+		};
+		B8C1466E6F45A25D1CDD1457781D963A /* Documents */ = {
+			isa = PBXGroup;
+			children = (
+				7A57ED8D1DFB248711380B56391DA56B /* GitHub */,
+			);
+			name = Documents;
+			path = Documents;
+			sourceTree = "<group>";
+		};
+		BA5C7665782B7047FCC5F0ED3CB57412 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				ED9EE9601DA7339C7B5973A7ACC5EBF0 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		BD4106D8AFAA9CE6F3B03BD9EC9F4261 /* audio_session */ = {
+			isa = PBXGroup;
+			children = (
+				4BD8F1752A7B14344BF1EBF5B377010C /* Sources */,
+			);
+			name = audio_session;
+			path = audio_session;
+			sourceTree = "<group>";
+		};
+		C1D8F1D09AD6AC308E2564AD2C6D77DB /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				5E16112F27E0106221FF83B5F219E013 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		C29D2C14FD4CCDB76AA706B31B10ED62 /* plugins */ = {
+			isa = PBXGroup;
+			children = (
+				6E652F4B24D02586E218B3C358A51470 /* path_provider_foundation */,
+			);
+			name = plugins;
+			path = plugins;
+			sourceTree = "<group>";
+		};
+		CC68EDB143E3A874B09639B1B874C865 /* Documents */ = {
+			isa = PBXGroup;
+			children = (
+				0D752E5EDCA80E5570585D3F0866C4AF /* GitHub */,
+			);
+			name = Documents;
+			path = Documents;
+			sourceTree = "<group>";
+		};
+		CEB1157FF07C080DD707F0A219963C2A /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				B4C675223D137D302B25BA37A563A791 /* just_audio.podspec */,
+				3D12E1D67FC1060E4D9A6D7F22FF6843 /* LICENSE */,
+			);
+			name = Pod;
 			sourceTree = "<group>";
 		};
 		CF1408CF629C7361332E53B88F7BD30C = {
 			isa = PBXGroup;
 			children = (
 				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
-				75F2A28C6080F6D8CDAC8C5D96346494 /* Development Pods */,
+				78693689DD13C51C1A05BAC53DCA3857 /* Development Pods */,
 				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
-				6A53FD638EF92DCED574F13D8372B988 /* Products */,
+				F9633BCD848375F6AB4223F9DBCC2D66 /* Products */,
 				2DB8426A477BA92773F00012EBA84D53 /* Targets Support Files */,
 			);
 			sourceTree = "<group>";
 		};
-		D121DB4C0B051F6C52D83877261C4A11 /* .. */ = {
+		D032F9D7E3120433518D5F75E167047B /* agencyhealth */ = {
 			isa = PBXGroup;
 			children = (
-				ADB9D14E97F6787440F30D5BD3B975EA /* .. */,
+				E3BDE6153742E9EB4B56B35838962CD5 /* flutter_app */,
 			);
-			name = ..;
-			path = ..;
+			name = agencyhealth;
+			path = agencyhealth;
 			sourceTree = "<group>";
 		};
 		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
@@ -532,23 +1137,161 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		E084E218904E2304060389E34A13ACA0 /* path_provider_foundation */ = {
+		D3F8E0FE1FD9ED6AA62DE7BA23339463 /* include */ = {
 			isa = PBXGroup;
 			children = (
-				169CEFEF6B6C5346EC684469770B9F3E /* messages.g.swift */,
-				2A4C642589B5EC283A899E794701A9F7 /* PathProviderPlugin.swift */,
+				946BE1AC143E752EEC91B8B4FE4329B1 /* just_audio */,
+			);
+			name = include;
+			path = include;
+			sourceTree = "<group>";
+		};
+		D62E6159A9F3E868FA51EDB5D569AF4B /* .symlinks */ = {
+			isa = PBXGroup;
+			children = (
+				3E6EFD52FFBA71AE0898A3AADF422458 /* plugins */,
+			);
+			name = .symlinks;
+			path = .symlinks;
+			sourceTree = "<group>";
+		};
+		D889CDBB7A56323A04D9D459729709E4 /* audio_session */ = {
+			isa = PBXGroup;
+			children = (
+				AADA7303382F56CEDE335AFCA316B881 /* ios */,
+			);
+			name = audio_session;
+			path = audio_session;
+			sourceTree = "<group>";
+		};
+		D9E1405BB2A0BFAB20CEC1A114D87D3F /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				9233D923EB6AE7FDCE56568A5E380B3B /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		DB38CE50BBB9350A61670C3A09307401 /* audio_session */ = {
+			isa = PBXGroup;
+			children = (
+				C7099F0B3C1D7342D89B3D743B852E8A /* AudioSessionPlugin.m */,
+				E6F4BE8038D3CA9FCB6A8DE1349DE68B /* DarwinAudioSession.m */,
+				E27309D2525C3363D76F0FFD81CAB833 /* include */,
+			);
+			name = audio_session;
+			path = audio_session;
+			sourceTree = "<group>";
+		};
+		DB628DE310570CD485E82314987067F6 /* path_provider_foundation */ = {
+			isa = PBXGroup;
+			children = (
+				3F7DA9BE5382B664F26B93A48F06FA06 /* darwin */,
 			);
 			name = path_provider_foundation;
 			path = path_provider_foundation;
 			sourceTree = "<group>";
 		};
-		E2F07A23A6AC1BB15A6B5B860FAB4743 /* agencyhealth */ = {
+		DC2116A2DDD4FD3DE26FFDABA562A47C /* plugins */ = {
 			isa = PBXGroup;
 			children = (
-				8018661BA822DCE134FE4A3B19EEE987 /* flutter_app */,
+				1F31707DE21F50E2196914C6953D7539 /* flutter_tts */,
 			);
-			name = agencyhealth;
-			path = agencyhealth;
+			name = plugins;
+			path = plugins;
+			sourceTree = "<group>";
+		};
+		DD49E04333F22263C76DD9D46CE17010 /* path_provider_foundation */ = {
+			isa = PBXGroup;
+			children = (
+				4EA5933E163EA65A9D47E576B18E5046 /* Sources */,
+			);
+			name = path_provider_foundation;
+			path = path_provider_foundation;
+			sourceTree = "<group>";
+		};
+		E0ED6FCB9ED52A5E78F41532DF74EA95 /* Classes */ = {
+			isa = PBXGroup;
+			children = (
+				9D8B6344697EBDC23B5AE76B71CE6B66 /* AudioCategory.swift */,
+				8B4E7089B78A15F0DEF8C8F06348F4C2 /* AudioCategoryOptions.swift */,
+				0443924B38D3A49FF500E9323E57E098 /* AudioModes.swift */,
+				D50282D755AC63098C16B60A9A80447B /* FlutterTtsPlugin.h */,
+				9D48A3F10C2F39281C018A89D01201D3 /* FlutterTtsPlugin.m */,
+				E3256B50E9F58EF4DD4CDD62BFED6A21 /* SwiftFlutterTtsPlugin.swift */,
+			);
+			name = Classes;
+			path = Classes;
+			sourceTree = "<group>";
+		};
+		E18411740B7CFD866840906079E1E5E6 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				37D83BCE6115BA07EC46A6FA695926D1 /* just_audio.modulemap */,
+				B638740AC88A0CCDA003AE884A27FFBF /* just_audio-dummy.m */,
+				49621C15A574A5F449CBDFED5911E9FC /* just_audio-Info.plist */,
+				6801EBA8646BE152B82C1C0D71AC5E69 /* just_audio-prefix.pch */,
+				894B940D8D6FC874B3282A636387865C /* just_audio-umbrella.h */,
+				6840F0767E0A73A1CD3F2B1D39359220 /* just_audio.debug.xcconfig */,
+				5901F809B58DE9E7039DF0753AE15256 /* just_audio.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../../../../Pods/Target Support Files/just_audio";
+			sourceTree = "<group>";
+		};
+		E184456D0BB76D33053F494A66DF0C80 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				FD8FE01D33EEF2A1050CEA767C0BBAB7 /* path_provider_foundation */,
+			);
+			name = Sources;
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		E21456381739AA102471AA97E82C4EFE /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				E2D4D52EC7AB1BBA03E25BF787682959 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		E27309D2525C3363D76F0FFD81CAB833 /* include */ = {
+			isa = PBXGroup;
+			children = (
+				4961263AE48C830E93FAC8E393770952 /* audio_session */,
+			);
+			name = include;
+			path = include;
+			sourceTree = "<group>";
+		};
+		E2D4D52EC7AB1BBA03E25BF787682959 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				F52605394DF5CF4C83FC58DB52643D72 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		E2E40A96ADC6C9E220EB5EC1F3C6E0F9 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				D9E1405BB2A0BFAB20CEC1A114D87D3F /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		E3BDE6153742E9EB4B56B35838962CD5 /* flutter_app */ = {
+			isa = PBXGroup;
+			children = (
+				576645279A12D30D070914E8F97B6DD5 /* ios */,
+			);
+			name = flutter_app;
+			path = flutter_app;
 			sourceTree = "<group>";
 		};
 		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
@@ -557,24 +1300,6 @@
 				384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */,
 			);
 			name = iOS;
-			sourceTree = "<group>";
-		};
-		E692A5529D277636162F7D694B4C598E /* .. */ = {
-			isa = PBXGroup;
-			children = (
-				10AB52FEA010D385D7BF10F38DEA9AAC /* .. */,
-			);
-			name = ..;
-			path = ..;
-			sourceTree = "<group>";
-		};
-		E745A8F48719C78EC1DCB69920F6EE7C /* ios */ = {
-			isa = PBXGroup;
-			children = (
-				B96B9B53639768EF98513D952A1E735C /* .symlinks */,
-			);
-			name = ios;
-			path = ios;
 			sourceTree = "<group>";
 		};
 		E806A4F97D48F5FD3B4CA1BC617EA1F5 /* Pods-Runner */ = {
@@ -595,28 +1320,188 @@
 			path = "Target Support Files/Pods-Runner";
 			sourceTree = "<group>";
 		};
-		FB77D7EAB3F9F1E0697B02E367A2896C /* .. */ = {
+		E9E958033DFB9C5EE8724F0E20876247 /* ios */ = {
 			isa = PBXGroup;
 			children = (
-				0AB3D9BFE0B44AE76C1B7D83F9610518 /* .. */,
-				122A3F44985FC1C673B33A3B87A1934A /* Documents */,
+				5F53C441C700A19470677F8FFBAA88FA /* .symlinks */,
+			);
+			name = ios;
+			path = ios;
+			sourceTree = "<group>";
+		};
+		EA1F18E7D0F658CC3A70A8BBC32290AE /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				82B0D334C60E35AE53E6342DEC5FA352 /* Flutter.podspec */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		EBA525DD359A0F2913D8E31DCECC4C69 /* flutter_app */ = {
+			isa = PBXGroup;
+			children = (
+				FFB4A771A48C3E0FF6A302F5F8AF0E7D /* ios */,
+			);
+			name = flutter_app;
+			path = flutter_app;
+			sourceTree = "<group>";
+		};
+		ED9EE9601DA7339C7B5973A7ACC5EBF0 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				A7C920A7CBF99D6F4BB47C7419280BFC /* .. */,
 			);
 			name = ..;
 			path = ..;
 			sourceTree = "<group>";
 		};
-		FDCE622910F4783CF703BF27D8906DAB /* darwin */ = {
+		EEB9FFBFE886669CB6BE66A67377E71A /* Flutter */ = {
 			isa = PBXGroup;
 			children = (
-				6436118CF08BB51AC0F38798FD21C700 /* path_provider_foundation */,
+				EA1F18E7D0F658CC3A70A8BBC32290AE /* Pod */,
+				3CB87C6AF76D57B96C5BB173C1827169 /* Support Files */,
+			);
+			name = Flutter;
+			path = ../Flutter;
+			sourceTree = "<group>";
+		};
+		F324702F38C7F2936C5C8DED94F236FC /* .symlinks */ = {
+			isa = PBXGroup;
+			children = (
+				DC2116A2DDD4FD3DE26FFDABA562A47C /* plugins */,
+			);
+			name = .symlinks;
+			path = .symlinks;
+			sourceTree = "<group>";
+		};
+		F52605394DF5CF4C83FC58DB52643D72 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				435B78DEE7E7D6297FF4FDCC56CF8B64 /* .. */,
+				B8C1466E6F45A25D1CDD1457781D963A /* Documents */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		F66E7C5B3C83EE2EB897D2E8728E3040 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				81AE41FA0197B1B4E50C4BD30F2FD70A /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		F7ED39EC3CA8E3EC07572BA6B68F5B7F /* path_provider_foundation */ = {
+			isa = PBXGroup;
+			children = (
+				8398D9F3064E569EEE009B1CCAD2D675 /* .. */,
+				A202098F5ACFA28F9A1E9A3E6DCF2D9F /* Pod */,
+				3FF8EF656DF7AC1A74DDFB56EE685FD1 /* Support Files */,
+			);
+			name = path_provider_foundation;
+			path = ../.symlinks/plugins/path_provider_foundation/darwin;
+			sourceTree = "<group>";
+		};
+		F81F7B7D598A12AD3134E8DA74EB49C1 /* Documents */ = {
+			isa = PBXGroup;
+			children = (
+				2D87706ADC6B5A8BCEE9FD66E154C45C /* GitHub */,
+			);
+			name = Documents;
+			path = Documents;
+			sourceTree = "<group>";
+		};
+		F9633BCD848375F6AB4223F9DBCC2D66 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DA105FC7B7CEC70A42A6278B43296D3C /* audio_session */,
+				F43FE4258608DD1EA2F82D2D8E504688 /* flutter_tts */,
+				1EDA0E26C8E71CD003C3B65C2E00B808 /* just_audio */,
+				AE157A33FEF959A214796BFF348717F6 /* path_provider_foundation */,
+				3DBD4BADE27F8B91024E4B4B4DD75DB5 /* path_provider_foundation-path_provider_foundation_privacy */,
+				669E8F25E1897672BDB80B7EB784DA24 /* Pods-Runner */,
+				6C3345B1B3CAEDF5B03B1F731FDC492E /* Pods-RunnerTests */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FA65F2DF8BD594999B629583C3D6ED2E /* darwin */ = {
+			isa = PBXGroup;
+			children = (
+				11C965CA7BE01FAE5C4E0DB5E3A004C5 /* path_provider_foundation */,
 			);
 			name = darwin;
 			path = darwin;
 			sourceTree = "<group>";
 		};
+		FC230A78176EF74B6BC06EE5EDF04094 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				1EB0C2BE8AE1407E49D7BF30113E0D22 /* .. */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		FD8FE01D33EEF2A1050CEA767C0BBAB7 /* path_provider_foundation */ = {
+			isa = PBXGroup;
+			children = (
+				0EF13D79DFAD89300225A3C0602DF686 /* Resources */,
+			);
+			name = path_provider_foundation;
+			path = path_provider_foundation;
+			sourceTree = "<group>";
+		};
+		FFB4A771A48C3E0FF6A302F5F8AF0E7D /* ios */ = {
+			isa = PBXGroup;
+			children = (
+				20B6EDC9F1C0955F0DFEDF72B6A9C096 /* .symlinks */,
+			);
+			name = ios;
+			path = ios;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
+		1E1635D12043750F8556445CD09660E1 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FF640F28D113825DCBA00454C94CFE82 /* flutter_tts-umbrella.h in Headers */,
+				0B912DE2EEDA3C72417895E14231CB4E /* FlutterTtsPlugin.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		34F35A6626640283FD8765693139B84E /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C9A34EA2A9F49FB4273B865F66ACA6D2 /* Pods-Runner-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3C2AF0554BA38885604CB55E13C4DE30 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C7C4EBC0FCB04F7BDF0313068BBCE83 /* AudioPlayer.h in Headers */,
+				CC23E3E2E7370D92804897E837B0B3E8 /* AudioSource.h in Headers */,
+				6A3726B2FE4F91DB6984D839ABE2DCB7 /* BetterEventChannel.h in Headers */,
+				AFDD88DE341F3FFAA91E85C10B32DD42 /* ClippingAudioSource.h in Headers */,
+				3A9BCFD18AFA64726C8767E104DB7084 /* ConcatenatingAudioSource.h in Headers */,
+				B4A6098DD5A1345EB24399EB4440BE67 /* IndexedAudioSource.h in Headers */,
+				79AFC971AD80EFAB8AFF7625E73164BB /* IndexedPlayerItem.h in Headers */,
+				DEE57963AD6B1AA9A8751D3EEF1C7968 /* just_audio-umbrella.h in Headers */,
+				BEAEE383F5ED20AEC780AA25E723099D /* JustAudioPlugin.h in Headers */,
+				2E5A828005BAC6DE1B89F91B95DF5A7D /* LoadControl.h in Headers */,
+				C85F6A0425C13D1B178899B24FF6CEC9 /* LoopingAudioSource.h in Headers */,
+				86F7AB9526FF0AD1B2A0DE0386F7E721 /* UriAudioSource.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		3EDC6BE0B2553C1412F3A2BA4A3EFCE4 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
@@ -625,11 +1510,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		C61B98762360AC15D5F6CDEAE9B8BF7E /* Headers */ = {
+		41AB4BE044F5FA4D6F3845D85175D54E /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				ED52F8A4D96447909CE8978C5AD95A41 /* Pods-Runner-umbrella.h in Headers */,
+				76A1F5DFF0343F252F255FA20E5AA3D9 /* audio_session-umbrella.h in Headers */,
+				B3C288E05E79BBD1346C9DA46895FE6E /* AudioSessionPlugin.h in Headers */,
+				8169D2D60EAACB01FE8BD20C5E6C723A /* DarwinAudioSession.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -656,11 +1543,30 @@
 			buildRules = (
 			);
 			dependencies = (
-				E7804F2A66E72CFB07DE04C5A332698A /* PBXTargetDependency */,
+				626112C97D48BE796C94F5E40AF696B8 /* PBXTargetDependency */,
 			);
 			name = "Pods-RunnerTests";
 			productName = Pods_RunnerTests;
 			productReference = 6C3345B1B3CAEDF5B03B1F731FDC492E /* Pods-RunnerTests */;
+			productType = "com.apple.product-type.framework";
+		};
+		4997056CD44885977FDDA89231FB552C /* audio_session */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A05D04AF757686F571B0328D5FD0D760 /* Build configuration list for PBXNativeTarget "audio_session" */;
+			buildPhases = (
+				41AB4BE044F5FA4D6F3845D85175D54E /* Headers */,
+				619E43A95A54210D6406C75CF4C20D1E /* Sources */,
+				8F1E1927D0A867870DDA6FE946167051 /* Frameworks */,
+				D454778C97881886C6009C3CC3D11D64 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0FC369BA47029E26EF1A305A3B87746C /* PBXTargetDependency */,
+			);
+			name = audio_session;
+			productName = audio_session;
+			productReference = DA105FC7B7CEC70A42A6278B43296D3C /* audio_session */;
 			productType = "com.apple.product-type.framework";
 		};
 		56F581DDCB0A032454E604885E17AE3C /* path_provider_foundation */ = {
@@ -675,41 +1581,82 @@
 			buildRules = (
 			);
 			dependencies = (
-				D0E73E64F2F03655AB46FF1E287BA96E /* PBXTargetDependency */,
-				E87F58C7F4DBA7620987180923B07FFD /* PBXTargetDependency */,
+				2DA9B177E15402CED5E6599AE4B6B308 /* PBXTargetDependency */,
+				20079DD47B65C0D63E294FD6B9790563 /* PBXTargetDependency */,
 			);
 			name = path_provider_foundation;
 			productName = path_provider_foundation;
 			productReference = AE157A33FEF959A214796BFF348717F6 /* path_provider_foundation */;
 			productType = "com.apple.product-type.framework";
 		};
-		8B74B458B450D74B75744B87BD747314 /* Pods-Runner */ = {
+		69142951CCBE6CE9314A7175AF8EA0C0 /* just_audio */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 34446929015F3E6FBFF35717A1FA4674 /* Build configuration list for PBXNativeTarget "Pods-Runner" */;
+			buildConfigurationList = 1ABDA37E690C30BC7D4276FDAD8139CC /* Build configuration list for PBXNativeTarget "just_audio" */;
 			buildPhases = (
-				C61B98762360AC15D5F6CDEAE9B8BF7E /* Headers */,
-				C01290E6D3CD004E479658CC4C786939 /* Sources */,
-				C389DBC35AB9556764E38499A21EDF5B /* Frameworks */,
-				92FFBC4D75094ED3F3A8FC24C1CBC355 /* Resources */,
+				3C2AF0554BA38885604CB55E13C4DE30 /* Headers */,
+				5376532AC83D6131FDDEF39480B00C0A /* Sources */,
+				5B660E451346D4D1BE29A68BDA2CADAA /* Frameworks */,
+				E29FEEDDA83DE52C1F7AF00C1A777D56 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				BF6069CD322ADD3ED2F50647E8886193 /* PBXTargetDependency */,
-				7ED57A6F39E3F5AAF7AD76F647E991D7 /* PBXTargetDependency */,
+				59084A153F591BA37655017414BD225E /* PBXTargetDependency */,
+			);
+			name = just_audio;
+			productName = just_audio;
+			productReference = 1EDA0E26C8E71CD003C3B65C2E00B808 /* just_audio */;
+			productType = "com.apple.product-type.framework";
+		};
+		8B74B458B450D74B75744B87BD747314 /* Pods-Runner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 657005CE06D8951FAE7EE8BD966751ED /* Build configuration list for PBXNativeTarget "Pods-Runner" */;
+			buildPhases = (
+				34F35A6626640283FD8765693139B84E /* Headers */,
+				1BD9A79129778BF20FC51D722BC267EF /* Sources */,
+				500A9E825FA742504AB96E80F6D30C2E /* Frameworks */,
+				B328C3A5C8A196BD3422F881B36129F0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E9CC38C869079AA7A57C748C2EF0609F /* PBXTargetDependency */,
+				C95BFB8E31E8048169E982B8F191E7D1 /* PBXTargetDependency */,
+				4BC00533280B9C6B95B343D49439C969 /* PBXTargetDependency */,
+				A72815BBACC97392183CB9CFA0D99F6B /* PBXTargetDependency */,
+				5254E4D2854E474F71B3F1B5AE2D9221 /* PBXTargetDependency */,
 			);
 			name = "Pods-Runner";
 			productName = Pods_Runner;
 			productReference = 669E8F25E1897672BDB80B7EB784DA24 /* Pods-Runner */;
 			productType = "com.apple.product-type.framework";
 		};
+		A5C0B44D7549B0967C4D47E461A50853 /* flutter_tts */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A5F3A7F6086226E17895629019744FB4 /* Build configuration list for PBXNativeTarget "flutter_tts" */;
+			buildPhases = (
+				1E1635D12043750F8556445CD09660E1 /* Headers */,
+				F568E276CC0B6A7749C4E56CB462E327 /* Sources */,
+				9BA899EF3F5DCD74ADAFC2EDB5F77D5D /* Frameworks */,
+				6BF56AD1842991456EB72B994115FBCC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C81BFC87F8B41EEB2042FBCDA1A4895D /* PBXTargetDependency */,
+			);
+			name = flutter_tts;
+			productName = flutter_tts;
+			productReference = F43FE4258608DD1EA2F82D2D8E504688 /* flutter_tts */;
+			productType = "com.apple.product-type.framework";
+		};
 		CACE6618E7996464E38687E13F67D945 /* path_provider_foundation-path_provider_foundation_privacy */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = C70D73411A1505771831E15184447ADA /* Build configuration list for PBXNativeTarget "path_provider_foundation-path_provider_foundation_privacy" */;
+			buildConfigurationList = 45F0EA1D4A3DA90B4EB7A4DB8A55F4F7 /* Build configuration list for PBXNativeTarget "path_provider_foundation-path_provider_foundation_privacy" */;
 			buildPhases = (
-				4820413F698457672B96C9A84D030D67 /* Sources */,
-				7134E0FCA7B3164ABEF7648D586C2596 /* Frameworks */,
-				11D8EFC577D00A9FFF1AA105E0246167 /* Resources */,
+				CCA86E8A25E5578A9BC33A49707A4AA5 /* Sources */,
+				ADAB0C547AB727B645FBBF858DC49A2B /* Frameworks */,
+				0A4B57D3FE5CC8463F8263B88A63065C /* Resources */,
 			);
 			buildRules = (
 			);
@@ -740,11 +1687,14 @@
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
 			minimizedProjectReferenceProxies = 0;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 6A53FD638EF92DCED574F13D8372B988 /* Products */;
+			productRefGroup = F9633BCD848375F6AB4223F9DBCC2D66 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
+				4997056CD44885977FDDA89231FB552C /* audio_session */,
 				1EFDDC32A34D56D411E640A81DCD9E73 /* Flutter */,
+				A5C0B44D7549B0967C4D47E461A50853 /* flutter_tts */,
+				69142951CCBE6CE9314A7175AF8EA0C0 /* just_audio */,
 				56F581DDCB0A032454E604885E17AE3C /* path_provider_foundation */,
 				CACE6618E7996464E38687E13F67D945 /* path_provider_foundation-path_provider_foundation_privacy */,
 				8B74B458B450D74B75744B87BD747314 /* Pods-Runner */,
@@ -754,11 +1704,11 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		11D8EFC577D00A9FFF1AA105E0246167 /* Resources */ = {
+		0A4B57D3FE5CC8463F8263B88A63065C /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				25A5E9E2D2C19682EC1AF9A8131FE757 /* PrivacyInfo.xcprivacy in Resources */,
+				5E487F673FC03436DDD7A2C3167E5E8E /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -769,7 +1719,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		92FFBC4D75094ED3F3A8FC24C1CBC355 /* Resources */ = {
+		6BF56AD1842991456EB72B994115FBCC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B328C3A5C8A196BD3422F881B36129F0 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -781,6 +1738,20 @@
 			buildActionMask = 2147483647;
 			files = (
 				14F8DD4CD78B04D048D64E6B0C8F4D0B /* path_provider_foundation-path_provider_foundation_privacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D454778C97881886C6009C3CC3D11D64 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E29FEEDDA83DE52C1F7AF00C1A777D56 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -805,57 +1776,249 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		4820413F698457672B96C9A84D030D67 /* Sources */ = {
+		1BD9A79129778BF20FC51D722BC267EF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55B8220E337E45F132D5527950EDAD0A /* Pods-Runner-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5376532AC83D6131FDDEF39480B00C0A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F9BC7954697C984EEF42FD5BEB5F2823 /* AudioPlayer.m in Sources */,
+				B583FD3A2C6F99B66A4C1E9E91E56C2D /* AudioSource.m in Sources */,
+				7B8EDE425E6C357AADCC5375F71A24C6 /* BetterEventChannel.m in Sources */,
+				8C81CA9C7C23726CE811699B5CF8D01B /* ClippingAudioSource.m in Sources */,
+				4C05CD418D4FB6BDC0E116ED3192944C /* ConcatenatingAudioSource.m in Sources */,
+				48EE716B1D6A621D010D68F55AB381A6 /* IndexedAudioSource.m in Sources */,
+				9D298016360550BDB51B60B736B65948 /* IndexedPlayerItem.m in Sources */,
+				87A6CA69AAA8850FB1C6AA84F4611835 /* just_audio-dummy.m in Sources */,
+				5C6FA06F1CBEA3846D90263899964CE5 /* JustAudioPlugin.m in Sources */,
+				A74BBADE00A387E78E34E9831C8F8966 /* LoadControl.m in Sources */,
+				0DF83BAD3319D9F1BFDF56557EE94D53 /* LoopingAudioSource.m in Sources */,
+				89D60AFF56DC0F0E69E9860FB521D6AB /* UriAudioSource.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		619E43A95A54210D6406C75CF4C20D1E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA8C80FB8CE1CF0E9E32D2571FCE70E0 /* audio_session-dummy.m in Sources */,
+				98FC83CBA7D47FCE1EF6354C330A69CE /* AudioSessionPlugin.m in Sources */,
+				DFE537CE2B57499D01D5FA282D897BD3 /* DarwinAudioSession.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CCA86E8A25E5578A9BC33A49707A4AA5 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		C01290E6D3CD004E479658CC4C786939 /* Sources */ = {
+		F568E276CC0B6A7749C4E56CB462E327 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2F42CA9AD2DB4D0408B9280FD030E6B4 /* Pods-Runner-dummy.m in Sources */,
+				9E52DF0A224A5086D8A90F1AA9F9D745 /* AudioCategory.swift in Sources */,
+				22C5783F2A201A3242C3CC31E14544F1 /* AudioCategoryOptions.swift in Sources */,
+				E5B25C37E5D09AC38CCF1C455089EE39 /* AudioModes.swift in Sources */,
+				C235561E398E9E752DC8B25897D18C9B /* flutter_tts-dummy.m in Sources */,
+				2C655C3C439C310E6B69E3DA1EEEC840 /* FlutterTtsPlugin.m in Sources */,
+				9CAA58993B3E58F327EA15BEF580584B /* SwiftFlutterTtsPlugin.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		7ED57A6F39E3F5AAF7AD76F647E991D7 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = path_provider_foundation;
-			target = 56F581DDCB0A032454E604885E17AE3C /* path_provider_foundation */;
-			targetProxy = 10290951591273D755AD0CC4BDB914C1 /* PBXContainerItemProxy */;
-		};
-		BF6069CD322ADD3ED2F50647E8886193 /* PBXTargetDependency */ = {
+		0FC369BA47029E26EF1A305A3B87746C /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = Flutter;
 			target = 1EFDDC32A34D56D411E640A81DCD9E73 /* Flutter */;
-			targetProxy = 35FA220553BC79B687E9E199B2A8CEA7 /* PBXContainerItemProxy */;
+			targetProxy = C0BE23FD32AF9C095B40909E713501AD /* PBXContainerItemProxy */;
 		};
-		D0E73E64F2F03655AB46FF1E287BA96E /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = Flutter;
-			target = 1EFDDC32A34D56D411E640A81DCD9E73 /* Flutter */;
-			targetProxy = 0A6A887606ED3FD494FF78E065ED61DB /* PBXContainerItemProxy */;
-		};
-		E7804F2A66E72CFB07DE04C5A332698A /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = "Pods-Runner";
-			target = 8B74B458B450D74B75744B87BD747314 /* Pods-Runner */;
-			targetProxy = 316C51BFA9B6ADF52C0846EE069A7E03 /* PBXContainerItemProxy */;
-		};
-		E87F58C7F4DBA7620987180923B07FFD /* PBXTargetDependency */ = {
+		20079DD47B65C0D63E294FD6B9790563 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = "path_provider_foundation-path_provider_foundation_privacy";
 			target = CACE6618E7996464E38687E13F67D945 /* path_provider_foundation-path_provider_foundation_privacy */;
-			targetProxy = B69F9BDCDB01ABEF9C68075DBDD377BC /* PBXContainerItemProxy */;
+			targetProxy = CD4763103708B30AF5BD7DB57EC163D5 /* PBXContainerItemProxy */;
+		};
+		2DA9B177E15402CED5E6599AE4B6B308 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Flutter;
+			target = 1EFDDC32A34D56D411E640A81DCD9E73 /* Flutter */;
+			targetProxy = FE904E5BBB3AC20E72A1BD7A16A51A37 /* PBXContainerItemProxy */;
+		};
+		4BC00533280B9C6B95B343D49439C969 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = flutter_tts;
+			target = A5C0B44D7549B0967C4D47E461A50853 /* flutter_tts */;
+			targetProxy = 6EE37A51881F9932164FAD19D3C7C82F /* PBXContainerItemProxy */;
+		};
+		5254E4D2854E474F71B3F1B5AE2D9221 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = path_provider_foundation;
+			target = 56F581DDCB0A032454E604885E17AE3C /* path_provider_foundation */;
+			targetProxy = B606E1079F670107254434794CA8DBD4 /* PBXContainerItemProxy */;
+		};
+		59084A153F591BA37655017414BD225E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Flutter;
+			target = 1EFDDC32A34D56D411E640A81DCD9E73 /* Flutter */;
+			targetProxy = D50FDB3C7779C90786C920EFC84564A6 /* PBXContainerItemProxy */;
+		};
+		626112C97D48BE796C94F5E40AF696B8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-Runner";
+			target = 8B74B458B450D74B75744B87BD747314 /* Pods-Runner */;
+			targetProxy = B4A0C44DD79E67AC9F0067C0E9F874DA /* PBXContainerItemProxy */;
+		};
+		A72815BBACC97392183CB9CFA0D99F6B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = just_audio;
+			target = 69142951CCBE6CE9314A7175AF8EA0C0 /* just_audio */;
+			targetProxy = 1E43E6A56F033E0225FE80A045E4CE66 /* PBXContainerItemProxy */;
+		};
+		C81BFC87F8B41EEB2042FBCDA1A4895D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Flutter;
+			target = 1EFDDC32A34D56D411E640A81DCD9E73 /* Flutter */;
+			targetProxy = E026E37736CC372E023DB8A10A22E52A /* PBXContainerItemProxy */;
+		};
+		C95BFB8E31E8048169E982B8F191E7D1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = audio_session;
+			target = 4997056CD44885977FDDA89231FB552C /* audio_session */;
+			targetProxy = CD6DFC90C3129EBA472F08C3A8E52FE4 /* PBXContainerItemProxy */;
+		};
+		E9CC38C869079AA7A57C748C2EF0609F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Flutter;
+			target = 1EFDDC32A34D56D411E640A81DCD9E73 /* Flutter */;
+			targetProxy = 2C70973FF90B9C63F7C29185F25B0981 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		01C61B1652B1224DEAF04490F3AFC1EE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 710CFFC8E812C33AC28EC895432FE434 /* flutter_tts.debug.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				GCC_PREFIX_HEADER = "Target Support Files/flutter_tts/flutter_tts-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/flutter_tts/flutter_tts-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/flutter_tts/flutter_tts.modulemap";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				PRODUCT_MODULE_NAME = flutter_tts;
+				PRODUCT_NAME = flutter_tts;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		04A5700F8AA32970B4A496115085C192 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 728A5ED1DD60BAC8C8F382A87B976F84 /* Pods-Runner.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = "Target Support Files/Pods-Runner/Pods-Runner-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-Runner/Pods-Runner.modulemap";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
 		077C7C76734FD6F7B076FA38B24A9923 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 03E8AD2E8B75443E12D3D3BD12A9900E /* Pods-RunnerTests.debug.xcconfig */;
@@ -913,9 +2076,66 @@
 			};
 			name = Debug;
 		};
+		07BEC1F5CCF65FC4464577180150C3CA /* Profile */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F1DD84B8775ACE8E38FEB0230C4F71B6 /* flutter_tts.release.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				GCC_PREFIX_HEADER = "Target Support Files/flutter_tts/flutter_tts-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/flutter_tts/flutter_tts-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/flutter_tts/flutter_tts.modulemap";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				PRODUCT_MODULE_NAME = flutter_tts;
+				PRODUCT_NAME = flutter_tts;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Profile;
+		};
 		084AA981C89715E7FC81F1C29525CCD7 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 455D20099A1A8BA2CB49BB58C670280C /* path_provider_foundation.release.xcconfig */;
+			baseConfigurationReference = FC857B965FC6FF879E85096577E21F1A /* path_provider_foundation.release.xcconfig */;
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
@@ -966,23 +2186,59 @@
 			};
 			name = Release;
 		};
-		453CA21499DB5DEA39B6CA0FA7EE205B /* Release */ = {
+		160AC84EB61E0920A7C6C245B33A078F /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 455D20099A1A8BA2CB49BB58C670280C /* path_provider_foundation.release.xcconfig */;
+			baseConfigurationReference = 5901F809B58DE9E7039DF0753AE15256 /* just_audio.release.xcconfig */;
 			buildSettings = {
-				CODE_SIGNING_ALLOWED = NO;
-				CODE_SIGNING_IDENTITY = "-";
-				CODE_SIGNING_REQUIRED = NO;
-				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/path_provider_foundation";
-				EXPANDED_CODE_SIGN_IDENTITY = "-";
-				IBSC_MODULE = path_provider_foundation;
-				INFOPLIST_FILE = "Target Support Files/path_provider_foundation/ResourceBundle-path_provider_foundation_privacy-path_provider_foundation-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				PRODUCT_NAME = path_provider_foundation_privacy;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				GCC_PREFIX_HEADER = "Target Support Files/just_audio/just_audio-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/just_audio/just_audio-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/just_audio/just_audio.modulemap";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				PRODUCT_MODULE_NAME = just_audio;
+				PRODUCT_NAME = just_audio;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				WRAPPER_EXTENSION = bundle;
+				VALIDATE_PRODUCT = YES;
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
 			};
 			name = Release;
 		};
@@ -1048,9 +2304,143 @@
 			};
 			name = Profile;
 		};
+		5669864F4315CF4CB6CF94D46B9FE4BB /* Profile */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FC857B965FC6FF879E85096577E21F1A /* path_provider_foundation.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_IDENTITY = "-";
+				CODE_SIGNING_REQUIRED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/path_provider_foundation";
+				EXPANDED_CODE_SIGN_IDENTITY = "-";
+				IBSC_MODULE = path_provider_foundation;
+				INFOPLIST_FILE = "Target Support Files/path_provider_foundation/ResourceBundle-path_provider_foundation_privacy-path_provider_foundation-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = path_provider_foundation_privacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Profile;
+		};
+		58B93D4E339CA57672193797BC228DB0 /* Profile */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5901F809B58DE9E7039DF0753AE15256 /* just_audio.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				GCC_PREFIX_HEADER = "Target Support Files/just_audio/just_audio-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/just_audio/just_audio-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/just_audio/just_audio.modulemap";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				PRODUCT_MODULE_NAME = just_audio;
+				PRODUCT_NAME = just_audio;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Profile;
+		};
+		60BB74AAD9F9BD9E37455B6CB66ADB81 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 694272E17EC59F1EE9C583887AF60A79 /* audio_session.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				GCC_PREFIX_HEADER = "Target Support Files/audio_session/audio_session-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/audio_session/audio_session-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/audio_session/audio_session.modulemap";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				PRODUCT_MODULE_NAME = audio_session;
+				PRODUCT_NAME = audio_session;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
 		66AB2934750D40AD8076557987F1C242 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = B738FB1A0D7DF7EE8C442418FEF0F621 /* Flutter.debug.xcconfig */;
+			baseConfigurationReference = 23DD7275F4A05FD7F518C83A7786653E /* Flutter.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -1067,9 +2457,65 @@
 			};
 			name = Debug;
 		};
+		67159611301BC38E8D0CB9CA6CDCCD8C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6840F0767E0A73A1CD3F2B1D39359220 /* just_audio.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				GCC_PREFIX_HEADER = "Target Support Files/just_audio/just_audio-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/just_audio/just_audio-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/just_audio/just_audio.modulemap";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				PRODUCT_MODULE_NAME = just_audio;
+				PRODUCT_NAME = just_audio;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
 		68EB1C7E16DC86CDCDCA7187DC97400C /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 5CDA7DB16B84942103283FD05C9D6E93 /* path_provider_foundation.debug.xcconfig */;
+			baseConfigurationReference = D4C4E39AB1FD710E58A8ADB36FB5B7B3 /* path_provider_foundation.debug.xcconfig */;
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
@@ -1120,18 +2566,16 @@
 			};
 			name = Debug;
 		};
-		76F392B51FD2A7E5F222A72BE6E2EC4D /* Release */ = {
+		6ACE1AC4560A8610FAC4A7FFE327AA54 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = B703785507B22BAF0B800737429577EC /* Pods-Runner.release.xcconfig */;
+			baseConfigurationReference = 67C8151FC33F46BC26FB361D7E37785A /* audio_session.debug.xcconfig */;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
 				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
 				DYLIB_COMPATIBILITY_VERSION = 1;
 				DYLIB_CURRENT_VERSION = 1;
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
@@ -1141,63 +2585,42 @@
 				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
 				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
 				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
-					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64\"",
 					"$(inherited)",
 				);
 				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
-					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
 					"$(inherited)",
 				);
-				INFOPLIST_FILE = "Target Support Files/Pods-Runner/Pods-Runner-Info.plist";
+				GCC_PREFIX_HEADER = "Target Support Files/audio_session/audio_session-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/audio_session/audio_session-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/Pods-Runner/Pods-Runner.modulemap";
+				MODULEMAP_FILE = "Target Support Files/audio_session/audio_session.modulemap";
+				ONLY_ACTIVE_ARCH = NO;
 				OTHER_LDFLAGS = (
 					"$(inherited)",
 					"-framework",
 					Flutter,
 				);
-				OTHER_LIBTOOLFLAGS = "";
-				PODS_ROOT = "$(SRCROOT)";
-				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
-				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				PRODUCT_MODULE_NAME = audio_session;
+				PRODUCT_NAME = audio_session;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
 				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
-			name = Release;
-		};
-		8A26196FABFA6E308D9F20A3309A0947 /* Profile */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 455D20099A1A8BA2CB49BB58C670280C /* path_provider_foundation.release.xcconfig */;
-			buildSettings = {
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGNING_ALLOWED = NO;
-				CODE_SIGNING_IDENTITY = "-";
-				CODE_SIGNING_REQUIRED = NO;
-				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/path_provider_foundation";
-				EXPANDED_CODE_SIGN_IDENTITY = "-";
-				IBSC_MODULE = path_provider_foundation;
-				INFOPLIST_FILE = "Target Support Files/path_provider_foundation/ResourceBundle-path_provider_foundation_privacy-path_provider_foundation-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				PRODUCT_NAME = path_provider_foundation_privacy;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-				WRAPPER_EXTENSION = bundle;
-			};
-			name = Profile;
+			name = Debug;
 		};
 		8DE5143C03248BB6CD542DE3963D6F3A /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -1265,6 +2688,120 @@
 			};
 			name = Debug;
 		};
+		8FBD2D18023C07DCFD27D88E943B62E6 /* Profile */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C50FD10CD19FF6999637BA5ECAF1681B /* Pods-Runner.profile.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = "Target Support Files/Pods-Runner/Pods-Runner-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-Runner/Pods-Runner.modulemap";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Profile;
+		};
+		9ADB909CCA4CE797067FA59A7EEC33F6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F1DD84B8775ACE8E38FEB0230C4F71B6 /* flutter_tts.release.xcconfig */;
+			buildSettings = {
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				GCC_PREFIX_HEADER = "Target Support Files/flutter_tts/flutter_tts-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/flutter_tts/flutter_tts-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/flutter_tts/flutter_tts.modulemap";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				PRODUCT_MODULE_NAME = flutter_tts;
+				PRODUCT_NAME = flutter_tts;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.2;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
 		9E406C6AAF85E580207CD97B0044DEAB /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -1327,26 +2864,62 @@
 			};
 			name = Release;
 		};
-		AD53BAD1E61E7CC348A54880D6A9AE57 /* Debug */ = {
+		A79E03B7E7C85A3545170421B85C68BD /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 5CDA7DB16B84942103283FD05C9D6E93 /* path_provider_foundation.debug.xcconfig */;
+			baseConfigurationReference = B703785507B22BAF0B800737429577EC /* Pods-Runner.release.xcconfig */;
 			buildSettings = {
-				CODE_SIGNING_ALLOWED = NO;
-				CODE_SIGNING_IDENTITY = "-";
-				CODE_SIGNING_REQUIRED = NO;
-				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/path_provider_foundation";
-				EXPANDED_CODE_SIGN_IDENTITY = "-";
-				IBSC_MODULE = path_provider_foundation;
-				INFOPLIST_FILE = "Target Support Files/path_provider_foundation/ResourceBundle-path_provider_foundation_privacy-path_provider_foundation-Info.plist";
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = "Target Support Files/Pods-Runner/Pods-Runner-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
 				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				ONLY_ACTIVE_ARCH = NO;
-				PRODUCT_NAME = path_provider_foundation_privacy;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-Runner/Pods-Runner.modulemap";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				WRAPPER_EXTENSION = bundle;
+				VALIDATE_PRODUCT = YES;
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
 			};
-			name = Debug;
+			name = Release;
 		};
 		B037CE77FDFCF8512BC2FCE5E90E788A /* Profile */ = {
 			isa = XCBuildConfiguration;
@@ -1397,6 +2970,62 @@
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Profile;
+		};
+		B1969FDCB804565E30CA66DC6994518E /* Profile */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 694272E17EC59F1EE9C583887AF60A79 /* audio_session.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_BITCODE = NO;
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
+					"$(inherited)",
+				);
+				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
+					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
+					"$(inherited)",
+				);
+				GCC_PREFIX_HEADER = "Target Support Files/audio_session/audio_session-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/audio_session/audio_session-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/audio_session/audio_session.modulemap";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-framework",
+					Flutter,
+				);
+				PRODUCT_MODULE_NAME = audio_session;
+				PRODUCT_NAME = audio_session;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VALIDATE_PRODUCT = YES;
 				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
@@ -1464,7 +3093,7 @@
 		};
 		B90F9ECA1CF6F4B009B3F630F29E5FEC /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = A6BE7892B260D891DF6066612190D39C /* Flutter.release.xcconfig */;
+			baseConfigurationReference = 269655E75EFF6F325E31C1C8910680F2 /* Flutter.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -1481,66 +3110,50 @@
 			};
 			name = Release;
 		};
-		D824B092882965AF7D7BBEA65C3B178A /* Profile */ = {
+		BA8432656C64E9CE8299540B5BE4E6E0 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = C50FD10CD19FF6999637BA5ECAF1681B /* Pods-Runner.profile.xcconfig */;
+			baseConfigurationReference = FC857B965FC6FF879E85096577E21F1A /* path_provider_foundation.release.xcconfig */;
 			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_BITCODE = NO;
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
-				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
-				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
-					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64\"",
-					"$(inherited)",
-				);
-				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
-					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios-release/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
-					"$(inherited)",
-				);
-				INFOPLIST_FILE = "Target Support Files/Pods-Runner/Pods-Runner-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_IDENTITY = "-";
+				CODE_SIGNING_REQUIRED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/path_provider_foundation";
+				EXPANDED_CODE_SIGN_IDENTITY = "-";
+				IBSC_MODULE = path_provider_foundation;
+				INFOPLIST_FILE = "Target Support Files/path_provider_foundation/ResourceBundle-path_provider_foundation_privacy-path_provider_foundation-Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/Pods-Runner/Pods-Runner.modulemap";
-				OTHER_LDFLAGS = (
-					"$(inherited)",
-					"-framework",
-					Flutter,
-				);
-				OTHER_LIBTOOLFLAGS = "";
-				PODS_ROOT = "$(SRCROOT)";
-				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
-				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				PRODUCT_NAME = path_provider_foundation_privacy;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
+				WRAPPER_EXTENSION = bundle;
 			};
-			name = Profile;
+			name = Release;
+		};
+		E1C420DF5E9BF69A9E789E4F9153E968 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D4C4E39AB1FD710E58A8ADB36FB5B7B3 /* path_provider_foundation.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_IDENTITY = "-";
+				CODE_SIGNING_REQUIRED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/path_provider_foundation";
+				EXPANDED_CODE_SIGN_IDENTITY = "-";
+				IBSC_MODULE = path_provider_foundation;
+				INFOPLIST_FILE = "Target Support Files/path_provider_foundation/ResourceBundle-path_provider_foundation_privacy-path_provider_foundation-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_NAME = path_provider_foundation_privacy;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
 		};
 		E239FD647EE9486C95091B1031AA1430 /* Profile */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 455D20099A1A8BA2CB49BB58C670280C /* path_provider_foundation.release.xcconfig */;
+			baseConfigurationReference = FC857B965FC6FF879E85096577E21F1A /* path_provider_foundation.release.xcconfig */;
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
@@ -1591,66 +3204,9 @@
 			};
 			name = Profile;
 		};
-		E2DFB8893A3CF8A832BCA4446B77A9D6 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 728A5ED1DD60BAC8C8F382A87B976F84 /* Pods-Runner.debug.xcconfig */;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_BITCODE = NO;
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				"EXCLUDED_ARCHS[sdk=iphoneos*]" = "$(inherited) armv7";
-				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "$(inherited) i386";
-				"FRAMEWORK_SEARCH_PATHS[sdk=iphoneos*]" = (
-					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64\"",
-					"$(inherited)",
-				);
-				"FRAMEWORK_SEARCH_PATHS[sdk=iphonesimulator*]" = (
-					"\"/Users/farhan/Downloads/flutter/bin/cache/artifacts/engine/ios/Flutter.xcframework/ios-arm64_x86_64-simulator\"",
-					"$(inherited)",
-				);
-				INFOPLIST_FILE = "Target Support Files/Pods-Runner/Pods-Runner-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/Pods-Runner/Pods-Runner.modulemap";
-				ONLY_ACTIVE_ARCH = NO;
-				OTHER_LDFLAGS = (
-					"$(inherited)",
-					"-framework",
-					Flutter,
-				);
-				OTHER_LIBTOOLFLAGS = "";
-				PODS_ROOT = "$(SRCROOT)";
-				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
-				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				"VALID_ARCHS[sdk=iphonesimulator*]" = "$(ARCHS_STANDARD)";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
 		ECADC3DA3CA35C50136F729EA9ECE827 /* Profile */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = A6BE7892B260D891DF6066612190D39C /* Flutter.release.xcconfig */;
+			baseConfigurationReference = 269655E75EFF6F325E31C1C8910680F2 /* Flutter.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -1670,12 +3226,22 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		34446929015F3E6FBFF35717A1FA4674 /* Build configuration list for PBXNativeTarget "Pods-Runner" */ = {
+		1ABDA37E690C30BC7D4276FDAD8139CC /* Build configuration list for PBXNativeTarget "just_audio" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				E2DFB8893A3CF8A832BCA4446B77A9D6 /* Debug */,
-				D824B092882965AF7D7BBEA65C3B178A /* Profile */,
-				76F392B51FD2A7E5F222A72BE6E2EC4D /* Release */,
+				67159611301BC38E8D0CB9CA6CDCCD8C /* Debug */,
+				58B93D4E339CA57672193797BC228DB0 /* Profile */,
+				160AC84EB61E0920A7C6C245B33A078F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		45F0EA1D4A3DA90B4EB7A4DB8A55F4F7 /* Build configuration list for PBXNativeTarget "path_provider_foundation-path_provider_foundation_privacy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E1C420DF5E9BF69A9E789E4F9153E968 /* Debug */,
+				5669864F4315CF4CB6CF94D46B9FE4BB /* Profile */,
+				BA8432656C64E9CE8299540B5BE4E6E0 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -1690,6 +3256,16 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		657005CE06D8951FAE7EE8BD966751ED /* Build configuration list for PBXNativeTarget "Pods-Runner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				04A5700F8AA32970B4A496115085C192 /* Debug */,
+				8FBD2D18023C07DCFD27D88E943B62E6 /* Profile */,
+				A79E03B7E7C85A3545170421B85C68BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		94078A06C17E946ADC1F2C06726219E5 /* Build configuration list for PBXAggregateTarget "Flutter" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -1700,12 +3276,22 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		C70D73411A1505771831E15184447ADA /* Build configuration list for PBXNativeTarget "path_provider_foundation-path_provider_foundation_privacy" */ = {
+		A05D04AF757686F571B0328D5FD0D760 /* Build configuration list for PBXNativeTarget "audio_session" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				AD53BAD1E61E7CC348A54880D6A9AE57 /* Debug */,
-				8A26196FABFA6E308D9F20A3309A0947 /* Profile */,
-				453CA21499DB5DEA39B6CA0FA7EE205B /* Release */,
+				6ACE1AC4560A8610FAC4A7FFE327AA54 /* Debug */,
+				B1969FDCB804565E30CA66DC6994518E /* Profile */,
+				60BB74AAD9F9BD9E37455B6CB66ADB81 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A5F3A7F6086226E17895629019744FB4 /* Build configuration list for PBXNativeTarget "flutter_tts" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				01C61B1652B1224DEAF04490F3AFC1EE /* Debug */,
+				07BEC1F5CCF65FC4464577180150C3CA /* Profile */,
+				9ADB909CCA4CE797067FA59A7EEC33F6 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

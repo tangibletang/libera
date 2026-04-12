@@ -18,7 +18,7 @@
 		</data>
 		<key>Assets.car</key>
 		<data>
-		ShDiYZiZ1qurL25YHjYfhwmo/hY=
+		Bsv9eWYCGcNmIAeBQl6jQBOgDec=
 		</data>
 		<key>Base.lproj/LaunchScreen.storyboardc/01J-lp-oVM-view-Ze5-6b-2t3.nib</key>
 		<data>
@@ -46,7 +46,7 @@
 		</data>
 		<key>Frameworks/App.framework/App</key>
 		<data>
-		hDH15dcj0+nVFZA7AXjbwPruD5w=
+		WTQBjJ8ka6hcfKgC4+ioLD2St10=
 		</data>
 		<key>Frameworks/App.framework/Info.plist</key>
 		<data>
@@ -54,15 +54,15 @@
 		</data>
 		<key>Frameworks/App.framework/_CodeSignature/CodeResources</key>
 		<data>
-		92rcR7tleQZkg9qRZlkSmOcIGtY=
+		h1MAbdfSgVSRjzZ3QXGWrHcwH0E=
 		</data>
 		<key>Frameworks/App.framework/flutter_assets/AssetManifest.bin</key>
 		<data>
-		ME0cAg6cl/bTZmwXEVgMugDccUI=
+		l9gnlW/Hu+NeHFOb+bLO1Vojrs8=
 		</data>
 		<key>Frameworks/App.framework/flutter_assets/AssetManifest.json</key>
 		<data>
-		oG5/OGn+vw7vp/nu5DUDoZJ4nFc=
+		4bxHbg1/n+Byqlcl/Uq6xFMfH8k=
 		</data>
 		<key>Frameworks/App.framework/flutter_assets/FontManifest.json</key>
 		<data>
@@ -70,11 +70,15 @@
 		</data>
 		<key>Frameworks/App.framework/flutter_assets/NOTICES.Z</key>
 		<data>
-		W40z79XBr8Lb4vrad6sWlxR9z7o=
+		4CAGehMkocefCq82/H3Och2fq2U=
 		</data>
 		<key>Frameworks/App.framework/flutter_assets/NativeAssetsManifest.json</key>
 		<data>
 		re4p7E8rPLLsN+wzaPN/+AVpXTY=
+		</data>
+		<key>Frameworks/App.framework/flutter_assets/assets/audio/.gitkeep</key>
+		<data>
+		2jmj7l5rSw0yVb/vlWAYkK/YBwk=
 		</data>
 		<key>Frameworks/App.framework/flutter_assets/fonts/MaterialIcons-Regular.otf</key>
 		<data>
@@ -86,7 +90,7 @@
 		</data>
 		<key>Frameworks/App.framework/flutter_assets/kernel_blob.bin</key>
 		<data>
-		ZTUYiUbIyo3lmK1dom6sujFEdDI=
+		uyQsYWadfpkS2oqptEI8Qgd/o5M=
 		</data>
 		<key>Frameworks/App.framework/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf</key>
 		<data>
@@ -196,6 +200,30 @@
 		<data>
 		ipm8hg7aB3LzsfShJfpNR0QQ4hw=
 		</data>
+		<key>Frameworks/audio_session.framework/Info.plist</key>
+		<data>
+		EP9wW3YbvusA+WFGxpl9sjhvfRw=
+		</data>
+		<key>Frameworks/audio_session.framework/_CodeSignature/CodeResources</key>
+		<data>
+		0GJqvf+k+KQlqvVoFdRcyp3r4Ow=
+		</data>
+		<key>Frameworks/audio_session.framework/audio_session</key>
+		<data>
+		mrme8xeVuuwd+Zd7SLUBGYtlv8A=
+		</data>
+		<key>Frameworks/just_audio.framework/Info.plist</key>
+		<data>
+		Z8n2SMock3YarrcWFQ7lhg3O0rk=
+		</data>
+		<key>Frameworks/just_audio.framework/_CodeSignature/CodeResources</key>
+		<data>
+		miSrZq0QuO8PrRqWX321uqdXc5Q=
+		</data>
+		<key>Frameworks/just_audio.framework/just_audio</key>
+		<data>
+		IwY7c4GfjV9/eydmoEz9wLiw99I=
+		</data>
 		<key>Frameworks/path_provider_foundation.framework/Info.plist</key>
 		<data>
 		o98gGClkVhmaYA1SYUnQfjDJ8q4=
@@ -226,7 +254,7 @@
 		</data>
 		<key>Runner.debug.dylib</key>
 		<data>
-		Tr97y6/1lHuONWdj6KC9/LBv19Y=
+		30ISy+3bo/hluXk/3CQRa14BWBQ=
 		</data>
 		<key>__preview.dylib</key>
 		<data>
@@ -260,7 +288,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Q/4QS5TtgCL1WNn7eDnGb0/xpx7dPYjOVo/lIUp0/V8=
+			obDYdQfQDiqOO7j7gJklzLFo8VAmbnvis1AMRuIie0s=
 			</data>
 		</dict>
 		<key>Base.lproj/LaunchScreen.storyboardc/01J-lp-oVM-view-Ze5-6b-2t3.nib</key>
@@ -309,7 +337,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+nyh8S2+ozt00tx/PSpp14WATU504rPg2PyQUcgR5o4=
+			/rXqzjxJpZJT6diC81dPhzS6+/9ZJvxzDBA321Y8Ja4=
 			</data>
 		</dict>
 		<key>Frameworks/App.framework/Info.plist</key>
@@ -323,21 +351,21 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			p/OqWdQTWorWX8znZtwJlJ8wbkv5HBCdbpmsJhv1CT8=
+			loetYNKDGNv1KFw16ZPq9OXEuMuroeMJoca730jGQNk=
 			</data>
 		</dict>
 		<key>Frameworks/App.framework/flutter_assets/AssetManifest.bin</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			AK9VrT1vIYmP534P8JLRoc2lLJQbaGDpko1FyK+MCV0=
+			PgN5yJQ7j98eE+Lx6n/ad4Ouv5naZ6+gCpPs2/KnhXc=
 			</data>
 		</dict>
 		<key>Frameworks/App.framework/flutter_assets/AssetManifest.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Sps95+7JukayebvM0TLjL1LW1VXXndpKp/O8tOm9ZR8=
+			m5tJPF3p7g27XvdqASO3NeIOjsbakcPSfYZeyA+VQiY=
 			</data>
 		</dict>
 		<key>Frameworks/App.framework/flutter_assets/FontManifest.json</key>
@@ -351,7 +379,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			6QLa+iJ4FceJFhItvJPc1mvpzAmmi1HueP4uA0Mlw5o=
+			VbRw/Kn9+9wEYeQRlj+yW/XCve+2DKQ2TAM8lxdaHCI=
 			</data>
 		</dict>
 		<key>Frameworks/App.framework/flutter_assets/NativeAssetsManifest.json</key>
@@ -359,6 +387,13 @@
 			<key>hash2</key>
 			<data>
 			lUijHkoEgTXB2U+Rkyi/tirix7s8q5ZVfHlB2ql3dss=
+			</data>
+		</dict>
+		<key>Frameworks/App.framework/flutter_assets/assets/audio/.gitkeep</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=
 			</data>
 		</dict>
 		<key>Frameworks/App.framework/flutter_assets/fonts/MaterialIcons-Regular.otf</key>
@@ -379,7 +414,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			R9WSUMieKlQeuGJTj5wNeF9ysKDOaqeDNXN29jMjvaI=
+			xPAd0+ZMFdY5iFO2F5nQkjWQKBvRlE+csXWv3rXXsUg=
 			</data>
 		</dict>
 		<key>Frameworks/App.framework/flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf</key>
@@ -571,6 +606,48 @@
 			wSU3Ai74GJkae/7UGnbY1q6WL/vA5lEax2Kl0IRef3w=
 			</data>
 		</dict>
+		<key>Frameworks/audio_session.framework/Info.plist</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			o3JKB7ohBByL1W2UvR7aN37dNiqMyb7NBvxEJxf3KAs=
+			</data>
+		</dict>
+		<key>Frameworks/audio_session.framework/_CodeSignature/CodeResources</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			EJRp48UIPQh5f1urHZoyvRm5PmA9wInvyDkNV7i/Qm0=
+			</data>
+		</dict>
+		<key>Frameworks/audio_session.framework/audio_session</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			IhMGsnUrbj00PA80NvM1FSoXEXxBMr9cQHmuo9urPGI=
+			</data>
+		</dict>
+		<key>Frameworks/just_audio.framework/Info.plist</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Ix1Z1glNNrr9a+JutnCfJJhhGVnq2SYh0VyKxalAaVE=
+			</data>
+		</dict>
+		<key>Frameworks/just_audio.framework/_CodeSignature/CodeResources</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			m4PEjEqodZIJBxIHLxm/SRVmBhX+IsL04o167DSPLTk=
+			</data>
+		</dict>
+		<key>Frameworks/just_audio.framework/just_audio</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			Tqor9G8AhVXkHAurM+6rVXGcbUzOejHglktyuFJjCew=
+			</data>
+		</dict>
 		<key>Frameworks/path_provider_foundation.framework/Info.plist</key>
 		<dict>
 			<key>hash2</key>
@@ -610,7 +687,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			BhVkLBtr9XdVP4jJ5ti0mhnLOV7ndh0/NKzTwUP89D8=
+			5k+fZ5kjKW8LWh4CVxa9rPcU+AOu96I5yXCzrkYGUPY=
 			</data>
 		</dict>
 		<key>__preview.dylib</key>
